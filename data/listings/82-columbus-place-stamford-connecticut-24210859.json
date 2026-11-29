@@ -64,7 +64,7 @@
   "lng": -73.513913
  },
  "facts": {
-  "dom": 59,
+  "dom": 60,
   "listed": "2026-09-30",
   "sewer": "Public Sewer Connected",
   "water": "Public Water Connected",
@@ -135,6 +135,35 @@
   }
  },
  "comps": [
+  {
+   "mls": "24212777",
+   "slug": "96-columbus-place-stamford-connecticut-24212777",
+   "address": {
+    "line": "96 Columbus Place",
+    "unit": "Unit 5",
+    "lineWithUnit": "96 Columbus Place Unit 5",
+    "city": "Stamford",
+    "state": "Connecticut",
+    "zip": "06907"
+   },
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1542.0,
+   "acres": null,
+   "price": 2850.0,
+   "date": "2026-11-24",
+   "listingType": "rent",
+   "rentPeriod": "month",
+   "geo": {
+    "lat": 41.099474,
+    "lng": -73.513477
+   },
+   "klass": "rental",
+   "tier": 3,
+   "why": "Within a 15-minute walk, sold in the last year",
+   "km": 0.06792682002118686,
+   "ppsf": 1.8482490272373542
+  },
   {
    "mls": "24134219",
    "slug": "44-mead-street-stamford-connecticut-24134219",
@@ -250,35 +279,6 @@
    "why": "Within a 15-minute walk, sold in the last year",
    "km": 0.18612870504224666,
    "ppsf": 1.5336134453781514
-  },
-  {
-   "mls": "24180929",
-   "slug": "17-oenoke-place-stamford-connecticut-24180929",
-   "address": {
-    "line": "17 Oenoke Place",
-    "unit": "Unit REAR Home",
-    "lineWithUnit": "17 Oenoke Place Unit REAR Home",
-    "city": "Stamford",
-    "state": "Connecticut",
-    "zip": "06907"
-   },
-   "beds": 4.0,
-   "baths": 3.0,
-   "sqft": 2350.0,
-   "acres": 0.25,
-   "price": 5300.0,
-   "date": "2026-07-13",
-   "listingType": "rent",
-   "rentPeriod": "month",
-   "geo": {
-    "lat": 41.098851,
-    "lng": -73.516609
-   },
-   "klass": "rental",
-   "tier": 3,
-   "why": "Within a 15-minute walk, sold in the last year",
-   "km": 0.226227116488167,
-   "ppsf": 2.25531914893617
   }
  ]
 }

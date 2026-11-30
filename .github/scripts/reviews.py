@@ -12,6 +12,15 @@ import tempfile
 
 SOURCE = 'https://www.google.com/maps?cid=2560278430302490413'
 PAGES = {'index.html', 'about.html', 'compare.html', 'top-realtors-stamford-ct.html', 'llms-full.txt'}
+SCORE = r'\b[1-5]\.\d'
+GOOGLE_TOTAL = r'\d+\s+Google\s+reviews\b'
+
+
+def replace_once(pattern, replacement, text, label):
+    result, hits = re.subn(pattern, replacement, text)
+    if hits != 1:
+        raise ValueError(f'Expected one {label}, found {hits}')
+    return result
 
 
 def validate(data):
@@ -33,25 +42,48 @@ def render(name, text, data):
     if name not in PAGES:
         return text
     count, rating = str(data['reviewCount']), f"{data['rating']:.1f}"
-    text, hits = re.subn(r'\b\d+(?= Google(?:\s|$))', count, text)
+    text, hits = re.subn(r'\b\d+(?=\s+Google\s+reviews\b)', count, text)
     if not hits:
         raise ValueError('Expected Google review copy missing: ' + name)
-    text = re.sub(r'\b\d+(?= Reviews \| John Restrepo)', count, text)
-    text = re.sub(r'(?<=average across <strong>)\d+(?=</strong> reviews)', count, text)
-    text = re.sub(r'(?<=★ \()\d+\+?(?= reviews\))', count, text)
-    # Only rating-specific contexts; do not rewrite CSS numbers or property facts.
-    text = re.sub(r'\b[1-5]\.\d(?=★|[- ]star| stars| rating| across | ★ \(|</strong> average|</strong> ·|</span><span class="u">★)', rating, text)
-    text = re.sub(r'(?<=aria-label=")[1-5]\.\d(?= stars from)', rating, text)
-    text = re.sub(r'(<span class="stars">)[★☆]+(</span>)',
-                  lambda m: m[1] + '★' * round(data['rating']) + '☆' * (5 - round(data['rating'])) + m[2], text)
+    # Rating copy is owned by this snapshot only when it names Google reviews
+    # or matches a specific review field on one of the consuming pages.
+    text, hits = re.subn(
+        SCORE + r'(?=(?:★ across|[- ]star (?:rating|record) across| across| stars</strong> across)\s+'
+        + GOOGLE_TOTAL + ')', rating, text)
+    if not hits:
+        raise ValueError('Expected Google rating copy missing: ' + name)
+    if name == 'index.html':
+        stars = '★' * round(data['rating']) + '☆' * (5 - round(data['rating']))
+        badge = (r'(<a class="reviews-badge[^"]*"[^>]* aria-label=")' + SCORE
+                 + r'( stars from ' + GOOGLE_TOTAL + r'"><span class="stars">)[★☆]+'
+                 + r'(</span> <strong>)' + SCORE + r'(</strong> · ' + GOOGLE_TOTAL + r'</a>)')
+        text = replace_once(badge, lambda m: m[1] + rating + m[2] + stars + m[3] + rating + m[4],
+                            text, 'homepage Google review badge')
+        title = SCORE + r'★ \d+(?= Reviews \| John Restrepo</title>)'
+        text = replace_once(title, f'{rating}★ {count}', text, 'homepage Google review title')
+        stat = (r'(<span class="cv">)' + SCORE
+                + r'(</span><span class="u">★</span></div><div class="l">Star rating across '
+                + GOOGLE_TOTAL + ')')
+        text = replace_once(stat, lambda m: m[1] + rating + m[2], text, 'homepage Google review stat')
+    if name == 'about.html':
+        row = r'(<th>Google reviews</th><td><strong>)' + SCORE + (
+            r'(</strong> average across <strong>)\d+(</strong> reviews</td>)')
+        text = replace_once(row, lambda m: m[1] + rating + m[2] + count + m[3],
+                            text, 'about-page Google review row')
+    if name == 'compare.html':
+        row = r'(<td[^>]*>)' + SCORE + r' ★ \(\d+\+? reviews\)(</td>)'
+        text = replace_once(row, lambda m: f'{m[1]}{rating} ★ ({count} reviews){m[2]}',
+                            text, 'comparison Google review cell')
     if name == 'top-realtors-stamford-ct.html':
         date = datetime.fromisoformat(data['checkedAt'].replace('Z', '+00:00'))
-        text = re.sub(r'(Google reviews \(verified )[^)]+',
-                      lambda m: m[1] + date.strftime('%B ') + str(date.day) + date.strftime(', %Y'), text)
+        text = replace_once(r'(Google reviews \(verified )[^)]+',
+                            lambda m: m[1] + date.strftime('%B ') + str(date.day) + date.strftime(', %Y'),
+                            text, 'directory Google review date')
     if name == 'llms-full.txt':
         date = datetime.fromisoformat(data['checkedAt'].replace('Z', '+00:00'))
-        text = re.sub(r'reviews \((?:as of|verified) [^)]+\)',
-                      'reviews (verified ' + date.strftime('%Y-%m-%d') + ')', text)
+        text = replace_once(r'(Google\s+reviews) \((?:as of|verified) [^)]+\)',
+                            lambda m: m[1] + ' (verified ' + date.strftime('%Y-%m-%d') + ')',
+                            text, 'AI guide Google review date')
     return text
 
 

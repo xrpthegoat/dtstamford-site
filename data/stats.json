@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-01T18:40:33Z",
+ "generatedAt": "2026-12-01T21:40:01Z",
  "date": "2026-12-01",
- "total": 1622,
- "soldComps": 11598,
- "forSale": 1029,
+ "total": 1620,
+ "soldComps": 11599,
+ "forSale": 1027,
  "forRent": 593,
  "active": 1133,
- "comingSoon": 7,
- "newTodayCount": 15,
+ "comingSoon": 8,
+ "newTodayCount": 22,
  "newToday": [
   {
    "mls": "24216678",
@@ -21,6 +21,20 @@
    "leasePriceDesc": null,
    "beds": 4,
    "baths": 5.0,
+   "withheld": false
+  },
+  {
+   "mls": "24224092",
+   "slug": "83-courtland-avenue-stamford-connecticut-24224092",
+   "url": "homes/83-courtland-avenue-stamford-connecticut-24224092.html",
+   "address": "83 Courtland Avenue",
+   "city": "Stamford",
+   "price": 550000.0,
+   "listingType": "sale",
+   "rentPeriod": null,
+   "leasePriceDesc": null,
+   "beds": 2,
+   "baths": 3.0,
    "withheld": false
   },
   {
@@ -64,37 +78,50 @@
    "beds": 1,
    "baths": 1.0,
    "withheld": false
+  },
+  {
+   "mls": "24224124",
+   "slug": "103-prospect-street-stamford-connecticut-24224124",
+   "url": "homes/103-prospect-street-stamford-connecticut-24224124.html",
+   "address": "103 prospect Street",
+   "city": "Stamford",
+   "price": 2200.0,
+   "listingType": "rent",
+   "rentPeriod": "month",
+   "leasePriceDesc": "Per Month",
+   "beds": 1,
+   "baths": 1.0,
+   "withheld": false
   }
  ],
  "refreshHours": 3,
  "saleBands": {
   "u300k": 82,
   "u600k": 266,
-  "u1m": 530
+  "u1m": 528
  },
  "rentStatisticsBasis": "Confirmed per-month asking prices only; other and unknown periods excluded",
  "rentBands": {
   "u1800": 28,
-  "u2200": 82,
-  "u3000": 225
+  "u2200": 83,
+  "u3000": 224
  },
- "medianSale": 998500.0,
+ "medianSale": 999000.0,
  "medianRent": 3596.0,
  "medianSaleStamford": 749000.0,
  "medianRentStamford": 3000.0,
  "stamfordSaleCount": 361,
  "medianSoldStamford": 727000,
  "stamfordSoldCount": 1152,
- "stamfordRentCount": 221,
+ "stamfordRentCount": 219,
  "medianDomStamford": 22,
  "towns": {
-  "Stamford": 584,
-  "Greenwich": 167,
-  "Norwalk": 434,
+  "Stamford": 582,
+  "Greenwich": 166,
+  "Norwalk": 435,
   "Darien": 79,
   "New Canaan": 112,
-  "Westport": 170,
-  "Fairfield": 1,
+  "Westport": 171,
   "Wilton": 74,
   "Redding": 1
  }

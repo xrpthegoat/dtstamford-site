@@ -363,13 +363,14 @@
   .hero-media::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(120% 80% at 80% 0%,transparent 40%,rgba(6,6,8,.4))}
   .hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:11vh}
   .hero h1{font-size:clamp(3rem,9vw,7.6rem);color:#fff;font-weight:600;letter-spacing:-.045em;margin:clamp(24px,3.2vw,36px) 0 0;max-width:16ch}
-  body.home-editorial .hero--avon .hero-location{font-weight:800;letter-spacing:-.045em}
-  body.home-editorial .hero--avon .hero-promise{font-size:clamp(2.5rem,5.5vw,5.25rem);font-weight:800;letter-spacing:-.035em;line-height:1.04;margin-top:.2em}
-  @media(min-width:761px){
-    body.home-editorial .hero--avon .hero-location{font-size:clamp(4rem,8.5vw,8rem)}
-  }
+  body.home-editorial .hero--avon .listing-offer{max-width:48rem}
+  body.home-editorial .hero--avon .listing-offer .hero-location{font-size:clamp(2.75rem,5.4vw,5.35rem);font-weight:800;letter-spacing:-.045em;line-height:1.02;text-wrap:balance}
+  body.home-editorial .hero--avon .listing-offer .hero-promise{font-size:clamp(1.95rem,4.3vw,4.2rem);font-weight:800;letter-spacing:-.035em;line-height:1.1;margin-top:.24em;max-width:none}
+  body.home-editorial .hero--avon .listing-rate{font-size:1.2em;letter-spacing:-.04em}
   @media(max-width:760px){
-    body.home-editorial .hero--avon .hero-promise{font-size:clamp(1.55rem,7vw,3.2rem);line-height:1.1;margin-top:.28em;max-width:none}
+    body.home-editorial .hero--avon .listing-offer{max-width:30rem}
+    body.home-editorial .hero--avon .listing-offer .hero-location{font-size:clamp(1.9rem,8.4vw,3.35rem)}
+    body.home-editorial .hero--avon .listing-offer .hero-promise{font-size:clamp(1.25rem,6.2vw,2.7rem);margin-top:.32em}
   }
   .hero h1 .g{background:linear-gradient(120deg,var(--gold-l),var(--gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
   .hero .sub{max-width:540px;margin:clamp(22px,3vw,32px) 0 0;font-size:clamp(1rem,1.5vw,1.22rem);color:#d6d7dd;line-height:1.55}
@@ -783,7 +784,7 @@
   <section class="hero hero--avon">
     <div class="wrap">
       <span class="eyebrow rv"><span class="dot"></span> Stamford · Connecticut</span>
-      <h1 class="rv d1"><span class="hero-location">Stamford.</span> <span class="hero-promise"><span class="g">Lower Commissions.</span></span></h1>
+      <h1 class="rv d1 listing-offer"><span class="hero-location">Full-Service Stamford Agents.</span> <span class="hero-promise"><span class="g"><strong class="listing-rate">1%</strong> Listing Commission.</span></span></h1>
       <div class="funfacts rv d2" aria-label="Stamford facts">
         <span class="ff on">About 50 minutes to Midtown Manhattan on Metro-North</span>
         <span class="ff">Connecticut's second-largest city — about 135,000 residents</span>

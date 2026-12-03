@@ -840,7 +840,6 @@
     .ms-eyebrow .s{font-size:.9rem}
     .magicsearch h2{font-family:"Bricolage Grotesque","Space Grotesk",system-ui,sans-serif;font-weight:700;font-size:clamp(1.55rem,3.6vw,2.35rem);line-height:1.08;letter-spacing:-.02em;color:#f3f3f5;margin:12px 0 7px}
     .magicsearch h2 .g{color:#e3c47e}
-    .magicsearch .ms-sub{color:#a9a9b2;font-size:.96rem;margin-bottom:20px}
     /* Sized up 2026-08-07 (John: "looks small — wider or even taller"). This is the primary entry
        point to the whole product, so it now reads as the hero control: wider (860 vs 690), a taller
        touch target (~64px vs ~50), a 2px accent border, and a soft accent glow so it separates from
@@ -870,14 +869,13 @@
     <div class="ms-wrap">
       
       <h2>Describe your home. <span class="g">We'll find it.</span></h2>
-      <p class="ms-sub">Say it the way you'd say it out loud — beds, budget, the train, the dog. No filters to fiddle with.</p>
       <form class="ms-bar" action="search.html" method="get" role="search">
         <span class="s" aria-hidden="true">✦</span>
         <input type="text" name="ai" autocomplete="off" aria-label="Describe the home you want, in plain English"
                placeholder="2-bed under $3,500 that takes dogs, walk to the train">
         <button type="submit">Search <span class="ms-arrow" aria-hidden="true">↗</span></button>
       </form>
-      <p style="font-size:12px;color:#aaaab3;margin:18px 0 0">Need help with paperwork? <a href="#guided-tools" style="color:var(--gold-l);border-bottom:1px solid #cbab6844;padding-bottom:2px">Explore the guided tools <span aria-hidden="true">↗</span></a></p>
+      <a class="seller-forms-link" href="#seller-forms">Seller forms</a>
     </div>
   </section>
 
@@ -1074,7 +1072,7 @@
 
   <section class="home-tools" id="guided-tools" aria-labelledby="tools-title">
     <div class="wrap">
-      <div class="tools-heading"><div><p class="tools-eyebrow">A little guidance. A clear next step.</p><h2 id="tools-title">Less paperwork.<br><span>More moving forward.</span></h2></div><p>Simple, guided tools for the next part of your move. Start where you are — I’m here when you need a hand.</p></div>
+      <div class="tools-heading"><h2 id="tools-title">Seller forms</h2></div>
       <div class="tools-grid">
         <article class="tool-card">
           <div class="tool-topline"><span class="tool-number">01 / YOUR NEXT MOVE</span><span class="tool-symbol" aria-hidden="true">↗</span></div>
@@ -1084,7 +1082,7 @@
           <div class="tool-bottom"><a href="move-planner.html" class="tool-link">Start my move plan <span aria-hidden="true">↗</span></a><small>No signup. Download your checklist to keep it.</small></div>
         </article>
 
-        <article class="tool-card tool-card-featured">
+        <article class="tool-card tool-card-featured" id="seller-forms">
           <div class="tool-topline"><span class="tool-number">02 / FOR SELLERS</span><span class="tool-symbol" aria-hidden="true">✧</span></div>
           <h3>Property disclosure wizard</h3>
           <p>Work through your Connecticut property disclosure one question at a time, review your answers, and prepare the official form.</p>

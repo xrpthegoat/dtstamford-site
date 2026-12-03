@@ -13,6 +13,78 @@ body:not(.home-editorial) :is(.eyebrow,.tag,.kicker,.k,.meta,.breadcrumbs,.crumb
 body:not(.home-editorial) :is(.btn,.btn-call,.go,.btn-mini){font-family:var(--sans);font-weight:600;letter-spacing:0;border-radius:12px;box-shadow:none}
 body:not(.home-editorial) :is(.btn-gold,.btn-call,.btn-mini){background:var(--gold-l);color:#211b10}
 body:not(.home-editorial) .btn-out{background:#ffffff04;border-color:#ffffff30}
+
+/* Marketing actions share the same sizing, finishes and keyboard focus. */
+body:not(.home-editorial, .app-body) :is(.btn, .btn-call),
+body.home-editorial :is(.btn, .hero .btn, .hero-valuation, .ms-bar button, .tool-link, .svc .go) {
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  box-shadow: none;
+  font: 650 0.85rem/1.25 var(--sans);
+  text-align: center;
+  text-transform: none;
+}
+body:not(.app-body) :is(.mmenu-foot, .callbar) .btn {
+  justify-content: center;
+  padding-inline: 12px;
+}
+body.home-editorial .hero-valuation {
+  display: inline-flex;
+  margin-left: 0;
+}
+body.home-editorial .svc .go {
+  align-self: flex-start;
+}
+body:not(.app-body) :is(.btn-gold, .btn-call),
+body.home-editorial :is(.hero .btn-gold, .ms-bar button) {
+  color: #211b10;
+  background: linear-gradient(180deg, #f1dfb8, #e6ca93);
+  border: 1px solid #f2deb4;
+}
+body:not(.app-body) :is(.btn-gold, .btn-call):hover,
+body.home-editorial :is(.hero .btn-gold, .ms-bar button):hover {
+  color: #211b10;
+  background: #f5e4c0;
+  box-shadow: none;
+}
+body:not(.home-editorial, .app-body) .btn-out,
+body.home-editorial :is(.btn-out, .hero .btn-out, .cta .btn-out, .hero-valuation, .tool-link, .svc .go) {
+  color: #f5f3ed;
+  background: #18181be8;
+  border: 1px solid #ffffff3d;
+}
+body:not(.home-editorial, .app-body) .btn-out:hover,
+body.home-editorial :is(.btn-out, .hero .btn-out, .cta .btn-out, .hero-valuation, .tool-link, .svc .go):hover {
+  color: #fff;
+  background: #292729;
+  border-color: #eed6a399;
+  box-shadow: none;
+}
+body:not(.app-body) :is(.btn, .btn-call, .hero-valuation, .ms-bar button, .tool-link, .svc .go):focus-visible {
+  outline: 2px solid #eed6a3;
+  outline-offset: 3px;
+}
+body:not(.app-body) :is(.btn > .arr, .mmenu-foot .btn > span[aria-hidden="true"], .mmenu-links .ar),
+body.home-editorial :is(.btn > .ic, .hero-valuation > span[aria-hidden="true"], .hero-agent-arrow,
+  .ms-arrow, .tool-link > span[aria-hidden="true"], .svc .go > .arr, .agent-credentials > span[aria-hidden="true"]) {
+  display: none;
+}
+
+body.home-editorial .magicsearch h2 { margin-bottom: 24px; }
+body.home-editorial .seller-forms-link {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 6px 2px;
+  color: var(--gold-l);
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+body.home-editorial #seller-forms { scroll-margin-top: 105px; }
+
 body:not(.home-editorial) :is(.bezel,.panel,.jcard,.guide-card,.tool-card,.listing-card){border-radius:16px;box-shadow:none}
 body:not(.home-editorial) :is(.bezel>.core,.panel){background:#101012;border-color:var(--line)}
 body:not(.home-editorial) :is(.nav,.mmenu-panel){border-color:#ffffff25}

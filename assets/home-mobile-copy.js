@@ -12,7 +12,7 @@
  const about=document.querySelector('.meet .row > div');if(about)collapse(about,':scope > p, :scope > .sign','Get to know John');
  document.querySelectorAll('.faq-cat').forEach(p=>collapse(p,':scope > .faq-list','View answers'));
  const hoods=document.querySelector('.hoods .row > div');if(hoods)collapse(hoods,':scope > p','Compare neighborhoods');
- const h=document.querySelector('.meet h2');if(h){h.classList.add('mobile-long-title');const s=document.createElement('h2');s.className='mobile-short-title';s.textContent='Meet John Restrepo.';h.after(s)}
+ const h=document.querySelector('.meet h2');if(h){h.classList.add('mobile-long-title');const s=document.createElement('h2');s.className='mobile-short-title';s.textContent='John & Jarah';h.after(s)}
  for(const [selector,title] of [['.faq .sec-head h2','Your questions, answered.'],['.hoods h2','Find your neighborhood.']]){const old=document.querySelector(selector);if(old){old.classList.add('mobile-long-title');const fresh=document.createElement('h2');fresh.className='mobile-short-title';fresh.textContent=title;old.after(fresh)}}
  const services=document.querySelector('.services .sec-head h2');if(services){services.classList.add('mobile-long-title');const s=document.createElement('h2');s.className='mobile-short-title';s.textContent='Buy. Sell. Rent.';services.after(s)}
 })();

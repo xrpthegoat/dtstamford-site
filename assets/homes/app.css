@@ -260,7 +260,7 @@ html{overflow-x:hidden;overscroll-behavior:none}
 .ai-relax:hover{background:rgba(203,171,104,.1)}
 
 /* ---------- APP SPLIT ---------- */
-.app{display:flex;height:calc(100vh - var(--hdr-h) - var(--fb-h));gap:0;overflow:hidden}
+.app{display:flex;flex-direction:row-reverse;height:calc(100vh - var(--hdr-h) - var(--fb-h));gap:0;overflow:hidden}
 .results{flex:1 1 54%;overflow-y:auto;overscroll-behavior:contain;padding:8px 22px 60px;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.14) transparent}
 .results::-webkit-scrollbar{width:9px}.results::-webkit-scrollbar-thumb{background:rgba(255,255,255,.12);border-radius:9px;border:2px solid transparent;background-clip:content-box}
 /* isolation:isolate contains Leaflet's internal panes (z-index 400) inside the map's own stacking
@@ -270,6 +270,7 @@ html{overflow-x:hidden;overscroll-behavior:none}
    sits below all app chrome. */
 .mapwrap{flex:1 1 46%;position:relative;isolation:isolate;z-index:0;border-left:1px solid var(--line)}
 #map{position:absolute;inset:0;background:#0a0a0d}
+.map-listings-link{display:none}
 
 /* view modes */
 .app[data-view="list"] .mapwrap{display:none}
@@ -581,8 +582,6 @@ html{overflow-x:hidden;overscroll-behavior:none}
   .fb-saved span{display:inline}
   .app{flex-direction:column;height:auto;overflow:visible}
   .app-body{overflow:auto}
-  .app[data-view="split"] .mapwrap{position:sticky;top:calc(var(--hdr-h) + var(--fb-h));height:42vh;flex:none}
-  .app[data-view="split"] .results{max-height:none}
   .mapwrap{height:60vh;border-left:0;border-top:1px solid var(--line)}
   .results{padding:8px 16px 80px}
 }
@@ -620,22 +619,13 @@ html{overflow-x:hidden;overscroll-behavior:none}
   .drop-btn{width:auto;justify-content:center;padding:10px 15px;min-height:40px;white-space:nowrap}
   .drop-panel{min-width:min(300px,92vw);max-width:92vw}
 
-  /* row 3: thin Saved + view toggle; Split is meaningless on a phone → hidden */
   /* row 3: Saved + Reset grouped on the left, List/Map pushed to the right */
   .fb-group-view{flex:1 1 100%;order:3;margin:0;justify-content:flex-start;align-items:center;gap:10px}
   .fb-group-view .fb-viewtoggle{margin-left:auto}
-  .vt-btn[data-view="split"]{display:none}
   .vt-btn{padding:8px 14px;min-height:34px}
   .fb-saved{padding:8px 12px;min-height:34px}
   .fb-badge{padding:8px 12px;min-height:34px}
   .fb-reset{padding:9px 13px;min-height:34px;flex:0 0 auto}
-
-  /* Split has no room on a phone. Render it exactly like List (map hidden, full-width cards),
-     independent of the JS default — so even if view state is 'split', the phone never shows the
-     cramped sticky map. The JS also flips the toggle to List; this is the CSS safety net. */
-  .app[data-view="split"] .mapwrap{display:none}
-  .app[data-view="split"] .results{max-height:none}
-  .app[data-view="split"] .cards{grid-template-columns:1fr}
 
   /* Map = full-screen mode on a phone (the floating toggle switches to it) */
   .app[data-view="map"] .mapwrap{height:calc(100vh - var(--hdr-h) - var(--fb-h) - 20px);min-height:70vh}
@@ -651,6 +641,26 @@ html{overflow-x:hidden;overscroll-behavior:none}
   .d-cta .btn[data-fav]{flex:1 1 auto;min-width:0}
   .d-cta .btn.d-cta-share{flex:0 0 54px;min-width:0;width:54px;padding:0}
 }
+@media(max-width:699px){
+  .vt-btn[data-view="split"], .app[data-view="split"] .mapwrap{display:none}
+}
+
+/* Tablet split puts the map before the listings in the page's scroll flow. */
+@media (min-width:700px) and (max-width:1000px), (min-width:1001px) and (max-width:1200px) and (orientation:portrait){
+  .app-body{overflow:visible}
+  .app{flex-direction:column;height:auto;overflow:visible}
+  .app .mapwrap{flex:none;height:56vh;height:56svh;min-height:340px;border-left:0;border-top:1px solid var(--line)}
+  .app[data-view="map"] .mapwrap{height:76vh;height:76svh;min-height:440px}
+  .results{overflow:visible;scroll-margin-top:calc(var(--hdr-h) + var(--fb-h) + 20px)}
+  .results-head{position:static}
+  .app[data-view="split"] .map-listings-link{
+    display:inline-flex;align-items:center;position:absolute;left:12px;bottom:12px;z-index:500;
+    min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;
+    background:#141416;color:var(--fg);font:600 .85rem/1.2 var(--sans);
+  }
+  .map-listings-link:focus-visible{outline:2px solid var(--gold-l);outline-offset:3px}
+}
+
 @media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;transition-duration:.001ms!important}}
 
 /* ============================================================

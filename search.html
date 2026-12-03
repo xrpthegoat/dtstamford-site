@@ -41,7 +41,7 @@
      integrity/crossorigin dropped — both are meaningless for same-origin assets. -->
 <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="assets/vendor/leaflet/MarkerCluster.css">
-<link rel="stylesheet" href="assets/homes/app.css?v=20260928-map">
+<link rel="stylesheet" href="assets/homes/app.css?v=20261203-tablet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Stamford MLS Home Search","applicationCategory":"RealEstateApplication","url":"https://dtstamford.com/search.html","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"John Restrepo","telephone":"+12038833399","url":"https://dtstamford.com/"}}
 </script>
@@ -54,7 +54,7 @@
 ]}
 </script>
 <link rel="stylesheet" href="/assets/mobile-layout.css?v=20261110brand">
-<link rel="stylesheet" href="/assets/studio-site.css?v=20261110site">
+<link rel="stylesheet" href="/assets/studio-site.css?v=20261203tablet">
 </head>
 <body id="top" class="app-body">
 <a class="skip" href="#app">Skip to content</a>
@@ -275,6 +275,14 @@
 
 <!-- ============ APP ============ -->
 <main class="app" id="app" data-view="split">
+  <section class="mapwrap" id="mapwrap" aria-label="Map of listings">
+    <div id="map"></div>
+    <a class="map-listings-link" href="#results">See listings</a>
+    <button class="map-search-here" id="searchHere" hidden>Search this area</button>
+    <button class="map-draw-btn" id="drawArea" type="button" aria-pressed="false" title="Draw a circle on the map to filter to that area">&#9998; Draw area</button>
+    <button class="map-clear-area" id="clearArea" type="button" hidden>&#10005; Clear area</button>
+  </section>
+
   <section class="results" id="results" aria-label="Listings">
     <h1 class="sr-only">Search Stamford, CT Homes for Sale &amp; Rentals — Live MLS Map</h1>
     <div class="results-head">
@@ -306,12 +314,6 @@
     <div class="idx-legal" id="idxLegal"></div>
   </section>
 
-  <section class="mapwrap" id="mapwrap" aria-label="Map of listings">
-    <div id="map"></div>
-    <button class="map-search-here" id="searchHere" hidden>Search this area</button>
-    <button class="map-draw-btn" id="drawArea" type="button" aria-pressed="false" title="Draw a circle on the map to filter to that area">&#9998; Draw area</button>
-    <button class="map-clear-area" id="clearArea" type="button" hidden>&#10005; Clear area</button>
-  </section>
 </main>
 
 <!-- ============ MOBILE FILTER SHEET ============ -->
@@ -370,7 +372,7 @@
 
 <script src="assets/vendor/leaflet/leaflet.js"></script>
 <script src="assets/vendor/leaflet/leaflet.markercluster.js"></script>
-<script type="module" src="assets/homes/app.js?v=20261110-search-states"></script>
+<script type="module" src="assets/homes/app.js?v=20261203-tablet"></script>
 <!-- Ask AI. Loads after app.js on purpose — it drives that app's filters through window.DTSSearch. -->
 <script type="module" src="assets/homes/ai-search.js?v=20260930-rental-period"></script>
 <!-- Phone filter sheet. Loads after app.js: it relocates that app's real .fb-drops element

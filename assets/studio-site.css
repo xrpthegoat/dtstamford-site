@@ -89,7 +89,7 @@ body:not(.home-editorial) :is(.bezel,.panel,.jcard,.guide-card,.tool-card,.listi
 body:not(.home-editorial) :is(.bezel>.core,.panel){background:#101012;border-color:var(--line)}
 body:not(.home-editorial) :is(.nav,.mmenu-panel){border-color:#ffffff25}
 body:not(.home-editorial) .nav{border-radius:10px;background:rgba(11,11,14,.88);box-shadow:none}
-body:not(.home-editorial) .nav-links{font-family:var(--sans);font-size:.72rem;letter-spacing:.015em}
+body:not(.home-editorial) .nav-links{align-items:center;font-family:var(--sans);font-size:.72rem;letter-spacing:.015em}
 body:not(.home-editorial) .nav-search-listings{border-radius:10px;background:var(--gold-l);box-shadow:none}
 body:not(.home-editorial) :is(input,select,textarea){font-family:var(--sans)}
 body:not(.home-editorial) :is(.prose,.article-body,.content) p{line-height:1.8}
@@ -152,7 +152,7 @@ body.app-body .card.is-sold .card-price{color:var(--sold-l)}
 body.app-body .card{padding:0}
 /* Opaque Studio surfaces avoid overlapping blur layers over photos and headings. */
 body.app-body :is(.nav,.filterbar,.fb-inner){backdrop-filter:none;-webkit-backdrop-filter:none}
-@media(min-width:1001px){
+@media(min-width:1001px) and (orientation:landscape), (min-width:1201px){
  body.app-body{display:flex;flex-direction:column;height:100dvh;min-height:0}
  body.app-body>header,body.app-body>.search-intro,body.app-body>.filterbar{flex-shrink:0}
  body.app-body>.app{flex:1;min-height:0;height:auto}

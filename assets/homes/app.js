@@ -13,6 +13,7 @@ const DATA_URL = 'data/listings.json?v=20260930-rental-period';
 const detailURL = slug => `data/listings/${encodeURIComponent(slug)}.json?v=20260930-rental-period`;
 const PHONE = '2038833399';
 const EMAIL = 'john@stamford-homes.com';
+const stackedTablet = window.matchMedia('(min-width:700px) and (max-width:1000px), (min-width:1001px) and (max-width:1200px) and (orientation:portrait)');
 const PAGE_SIZE = 24;      // cards rendered per IntersectionObserver page
 const PLACEHOLDER_PHOTO = 'assets/stamford-ct-single-family-home-exterior.jpg';
 
@@ -404,6 +405,7 @@ async function load() {
   buildPriceSelects();
   initMap();
   readURL();
+  syncMapWheelZoom();
   render();
   const note = $('#sampleNote');
   // Show the "preview data" banner ONLY when the feed is not real MLS. A real feed's source is
@@ -1083,6 +1085,12 @@ function addBaseMap(target) {
     className: 'dts-map-tiles',
   }).addTo(target);
 }
+// In stacked Split view, scrolling over the map should continue down to the listings.
+function syncMapWheelZoom() {
+  if (!map) return;
+  if (stackedTablet.matches && state.view === 'split') map.scrollWheelZoom.disable();
+  else map.scrollWheelZoom.enable();
+}
 function initMap() {
   map = L.map('map', { zoomControl: true, attributionControl: true, scrollWheelZoom: true })
     .setView([41.053, -73.538], 12);
@@ -1743,6 +1751,7 @@ function wireControls() {
     state.view = v.dataset.view;
     $$('.vt-btn').forEach(x => x.classList.toggle('is-on', x === v));
     $('#app').dataset.view = state.view;
+    syncMapWheelZoom();
     if (state.view === 'map') {
       // "Show me all my listings on one map." Clear any previously-panned bounds and re-render so
       // the full filtered set is on the map, then fit to all of them once the container is sized.
@@ -1756,11 +1765,11 @@ function wireControls() {
     syncURL();
   }));
 
-  // On a phone, "Split" (map + list side by side) has no room — fall back to List so the whole
+  // On a narrow phone, fall back from Split to List so the whole
   // screen is homes, with Map as its own full-screen mode. Only converts the default 'split';
   // an explicit Map/List choice is left alone.
   function applyMobileView() {
-    if (window.innerWidth <= 760 && state.view === 'split') {
+    if (window.innerWidth <= 699 && state.view === 'split') {
       state.view = 'list';
       $$('.vt-btn').forEach(x => x.classList.toggle('is-on', x.dataset.view === 'list'));
       $('#app').dataset.view = 'list';
@@ -1769,6 +1778,7 @@ function wireControls() {
   }
   applyMobileView();
   window.addEventListener('resize', applyMobileView);
+  stackedTablet.addEventListener('change', syncMapWheelZoom);
 
   // drawer close
   $('#drawerClose').addEventListener('click', closeDetail);

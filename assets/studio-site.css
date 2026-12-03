@@ -166,16 +166,3 @@ body.app-body :is(.nav,.filterbar,.fb-inner){backdrop-filter:none;-webkit-backdr
  body:not(.home-editorial) header .brand{flex:0 0 auto}
 }
 body:not(.home-editorial) header .nav{backdrop-filter:none;-webkit-backdrop-filter:none}
-
-/* Temporary portrait visibility and homepage layout. */
-img[src$="/john-restrepo-stamford-ct-real-estate-agent-headshot.jpg"] {
-  display: none !important;
-}
-picture:has(> img[src$="/john-restrepo-stamford-ct-real-estate-agent-headshot.jpg"]),
-main.prose > figure:has(> picture > img[src$="/john-restrepo-stamford-ct-real-estate-agent-headshot.jpg"]) {
-  display: none !important;
-}
-body.home-editorial .hero-agent { grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 861px) {
-  body.home-editorial .meet .row { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
-}

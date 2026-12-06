@@ -20,6 +20,9 @@ jobs:
       url: ${{ steps.retry_deployment.outputs.page_url || steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    env:
+      # Rerunning a workflow can leave earlier artifacts in the same run.
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
     steps:
       - uses: actions/checkout@v4
       - name: Verify site integrity (block deploy if a page/link/asset is missing)
@@ -42,10 +45,13 @@ jobs:
           enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
           path: ${{ runner.temp }}/pages-site
       - id: deployment
         uses: actions/deploy-pages@v4
         continue-on-error: true
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
       # Give GitHub time to expose the uploaded artifact or recover from a failed Pages rollout.
       # Reuse the validated artifact and let a second failure fail the job.
       - name: Wait before retrying Pages deployment
@@ -55,3 +61,5 @@ jobs:
         if: steps.deployment.outcome == 'failure'
         id: retry_deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}

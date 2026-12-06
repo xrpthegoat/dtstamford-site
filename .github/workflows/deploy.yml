@@ -17,7 +17,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.retry_deployment.outputs.page_url || steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -44,4 +44,14 @@ jobs:
         with:
           path: ${{ runner.temp }}/pages-site
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # Give GitHub time to expose the uploaded artifact or recover from a failed Pages rollout.
+      # Reuse the validated artifact and let a second failure fail the job.
+      - name: Wait before retrying Pages deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - name: Retry Pages deployment
+        if: steps.deployment.outcome == 'failure'
+        id: retry_deployment
         uses: actions/deploy-pages@v4

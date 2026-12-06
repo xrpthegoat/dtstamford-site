@@ -1,14 +1,43 @@
 {
- "generatedAt": "2026-12-06T15:39:09Z",
+ "generatedAt": "2026-12-06T18:39:23Z",
  "date": "2026-12-06",
  "total": 1592,
  "soldComps": 11588,
- "forSale": 998,
- "forRent": 594,
- "active": 1141,
+ "forSale": 997,
+ "forRent": 595,
+ "active": 1140,
  "comingSoon": 5,
- "newTodayCount": 0,
- "newToday": [],
+ "newTodayCount": 2,
+ "newToday": [
+  {
+   "mls": "24225043",
+   "slug": "219-main-street-stamford-connecticut-24225043",
+   "url": "homes/219-main-street-stamford-connecticut-24225043.html",
+   "address": "219 Main Street",
+   "city": "Stamford",
+   "price": 2300.0,
+   "listingType": "rent",
+   "rentPeriod": "month",
+   "leasePriceDesc": "Per Month",
+   "beds": 2,
+   "baths": 2.0,
+   "withheld": false
+  },
+  {
+   "mls": "24225044",
+   "slug": "44-sinawoy-road-greenwich-connecticut-24225044",
+   "url": "homes/44-sinawoy-road-greenwich-connecticut-24225044.html",
+   "address": "44 Sinawoy Road",
+   "city": "Greenwich",
+   "price": 2375.0,
+   "listingType": "rent",
+   "rentPeriod": "month",
+   "leasePriceDesc": "Per Month",
+   "beds": 2,
+   "baths": 1.0,
+   "withheld": false
+  }
+ ],
  "refreshHours": 3,
  "saleBands": {
   "u300k": 81,
@@ -19,10 +48,10 @@
  "rentBands": {
   "u1800": 29,
   "u2200": 88,
-  "u3000": 229
+  "u3000": 231
  },
- "medianSale": 988500,
- "medianRent": 3500,
+ "medianSale": 988000.0,
+ "medianRent": 3500.0,
  "medianSaleStamford": 739000.0,
  "medianRentStamford": 3000,
  "stamfordSaleCount": 353,
@@ -32,11 +61,11 @@
  "medianDomStamford": 22,
  "towns": {
   "Stamford": 577,
-  "Greenwich": 158,
+  "Greenwich": 159,
   "Norwalk": 430,
   "Darien": 79,
   "New Canaan": 107,
-  "Westport": 166,
+  "Westport": 165,
   "Wilton": 74,
   "Redding": 1
  }

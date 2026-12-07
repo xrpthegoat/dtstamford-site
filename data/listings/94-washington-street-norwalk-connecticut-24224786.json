@@ -1,6 +1,6 @@
 {
  "mls": "24224786",
- "slug": "norwalk-connecticut-24224786",
+ "slug": "94-washington-street-norwalk-connecticut-24224786",
  "status": "Active",
  "listingType": "sale",
  "propertyType": "Condo/Co-Op For Sale",
@@ -9,18 +9,18 @@
  "closeDate": null,
  "beds": null,
  "baths": 1.0,
- "sqft": 384.0,
+ "sqft": 400.0,
  "yearBuilt": 1982.0,
  "acres": null,
  "address": {
-  "line": null,
-  "unit": null,
-  "lineWithUnit": null,
+  "line": "94 Washington Street",
+  "unit": "Unit 3A",
+  "lineWithUnit": "94 Washington Street Unit 3A",
   "city": "Norwalk",
   "state": "Connecticut",
   "zip": "06854"
  },
- "addressWithheld": true,
+ "addressWithheld": false,
  "attribution": {
   "office": "DBA Options Real Estate",
   "officeId": "3161",
@@ -36,6 +36,10 @@
  ],
  "primaryPhotoOnly": false,
  "updated": "2026-12-04T18:55:53",
+ "geo": {
+  "lat": 41.098763,
+  "lng": -73.418043
+ },
  "facts": {
   "dom": 3,
   "listed": "2026-12-04",
@@ -69,8 +73,7 @@
   "waterfront": "Not Applicable",
   "directWaterfront": "0"
  },
- "indexable": false,
- "geo": null,
+ "indexable": true,
  "meta": {
   "disclaimer": "Listing data is provided courtesy of SmartMLS. Information is deemed reliable but not guaranteed accurate by the MLS. IDX information is provided exclusively for consumers' personal, non-commercial use and may not be used for any purpose other than to identify prospective properties consumers may be interested in purchasing.",
   "attribution": "Listing data provided courtesy of SmartMLS."
@@ -81,38 +84,44 @@
    "middle": null,
    "high": null,
    "lookup": "https://www.norwalkps.org/"
+  },
+  "grocery": [
+   {
+    "n": "Patel Brothers",
+    "mi": 1.02,
+    "lat": 41.102906,
+    "lng": -73.436767
+   },
+   {
+    "n": "Stop & Shop",
+    "mi": 1.11,
+    "lat": 41.100397,
+    "lng": -73.439293
+   }
+  ],
+  "pharmacy": {
+   "n": "CVS Pharmacy",
+   "mi": 0.92,
+   "lat": 41.102472,
+   "lng": -73.434944,
+   "chain": "CVS"
+  },
+  "train": {
+   "n": "South Norwalk",
+   "mi": 0.29,
+   "lat": 41.095672,
+   "lng": -73.421925,
+   "walk": 6,
+   "line": "Metro-North Railroad;CTrail"
+  },
+  "bus": {
+   "n": "Bus stop",
+   "mi": 0.88,
+   "lat": 41.11146,
+   "lng": -73.41981
   }
  },
  "comps": [
-  {
-   "mls": "24172968",
-   "slug": "94-washington-street-norwalk-connecticut-24172968",
-   "address": {
-    "line": "94 Washington Street",
-    "unit": "Unit 14",
-    "lineWithUnit": "94 Washington Street Unit 14",
-    "city": "Norwalk",
-    "state": "Connecticut",
-    "zip": "06854"
-   },
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 429.0,
-   "acres": null,
-   "price": 190000.0,
-   "date": "2026-10-09",
-   "listingType": "sale",
-   "rentPeriod": null,
-   "geo": {
-    "lat": 41.098858,
-    "lng": -73.41813
-   },
-   "klass": "condo",
-   "tier": 5,
-   "why": "Same town, sold in the last 3 years",
-   "km": null,
-   "ppsf": 442.8904428904429
-  },
   {
    "mls": "24198207",
    "slug": "94-washington-street-norwalk-connecticut-24198207",
@@ -137,97 +146,126 @@
     "lng": -73.418043
    },
    "klass": "condo",
-   "tier": 5,
-   "why": "Same town, sold in the last 3 years",
-   "km": null,
+   "tier": 1,
+   "why": "Same building, sold in the last year",
+   "km": 0.0,
    "ppsf": 536.1305361305361
   },
   {
-   "mls": "24203744",
-   "slug": "1-walter-avenue-norwalk-connecticut-24203744",
+   "mls": "24172968",
+   "slug": "94-washington-street-norwalk-connecticut-24172968",
    "address": {
-    "line": "1 Walter Avenue",
-    "unit": "Unit 10",
-    "lineWithUnit": "1 Walter Avenue Unit 10",
+    "line": "94 Washington Street",
+    "unit": "Unit 14",
+    "lineWithUnit": "94 Washington Street Unit 14",
     "city": "Norwalk",
     "state": "Connecticut",
-    "zip": "06851"
+    "zip": "06854"
    },
    "beds": 1.0,
    "baths": 1.0,
-   "sqft": 432.0,
+   "sqft": 429.0,
    "acres": null,
-   "price": 204000.0,
-   "date": "2026-09-30",
+   "price": 190000.0,
+   "date": "2026-10-09",
    "listingType": "sale",
    "rentPeriod": null,
    "geo": {
-    "lat": 41.12329,
-    "lng": -73.398026
+    "lat": 41.098858,
+    "lng": -73.41813
    },
    "klass": "condo",
-   "tier": 5,
-   "why": "Same town, sold in the last 3 years",
-   "km": null,
-   "ppsf": 472.22222222222223
+   "tier": 1,
+   "why": "Same building, sold in the last year",
+   "km": 0.012834838486650485,
+   "ppsf": 442.8904428904429
   },
   {
-   "mls": "24167267",
-   "slug": "1-walter-avenue-norwalk-connecticut-24167267",
+   "mls": "24072483",
+   "slug": "94-washington-street-norwalk-connecticut-24072483",
    "address": {
-    "line": "1 Walter Avenue",
-    "unit": "Unit 42",
-    "lineWithUnit": "1 Walter Avenue Unit 42",
+    "line": "94 Washington Street",
+    "unit": "Apt 1",
+    "lineWithUnit": "94 Washington Street Apt 1",
     "city": "Norwalk",
     "state": "Connecticut",
-    "zip": "06851"
+    "zip": "06854"
    },
-   "beds": 1.0,
+   "beds": 0.0,
    "baths": 1.0,
-   "sqft": 494.0,
+   "sqft": 429.0,
    "acres": null,
-   "price": 223900.0,
-   "date": "2026-07-10",
+   "price": 190000.0,
+   "date": "2025-10-15",
    "listingType": "sale",
    "rentPeriod": null,
    "geo": {
-    "lat": 41.123485,
-    "lng": -73.398049
+    "lat": 41.098867,
+    "lng": -73.41823
    },
    "klass": "condo",
-   "tier": 5,
-   "why": "Same town, sold in the last 3 years",
-   "km": null,
-   "ppsf": 453.2388663967611
+   "tier": 2,
+   "why": "Same building, sold in the last 2 years",
+   "km": 0.019474716233751247,
+   "ppsf": 442.8904428904429
   },
   {
-   "mls": "24160577",
-   "slug": "8-oakwood-avenue-norwalk-connecticut-24160577",
+   "mls": "24080339",
+   "slug": "94-washington-street-norwalk-connecticut-24080339",
    "address": {
-    "line": "8 Oakwood Avenue",
-    "unit": "Apt B13",
-    "lineWithUnit": "8 Oakwood Avenue Apt B13",
+    "line": "94 Washington Street",
+    "unit": "Apt 3",
+    "lineWithUnit": "94 Washington Street Apt 3",
     "city": "Norwalk",
     "state": "Connecticut",
-    "zip": "06850"
+    "zip": "06854"
    },
-   "beds": 1.0,
+   "beds": null,
    "baths": 1.0,
-   "sqft": 514.0,
+   "sqft": 429.0,
    "acres": null,
-   "price": 270000.0,
-   "date": "2026-05-13",
+   "price": 184000.0,
+   "date": "2025-06-05",
    "listingType": "sale",
    "rentPeriod": null,
    "geo": {
-    "lat": 41.148327,
-    "lng": -73.428879
+    "lat": 41.098867,
+    "lng": -73.41823
    },
    "klass": "condo",
-   "tier": 5,
-   "why": "Same town, sold in the last 3 years",
-   "km": null,
-   "ppsf": 525.2918287937744
+   "tier": 2,
+   "why": "Same building, sold in the last 2 years",
+   "km": 0.019474716233751247,
+   "ppsf": 428.9044289044289
+  },
+  {
+   "mls": "24123895",
+   "slug": "110-washington-street-norwalk-connecticut-24123895",
+   "address": {
+    "line": "110 Washington Street",
+    "unit": "Apt 202",
+    "lineWithUnit": "110 Washington Street Apt 202",
+    "city": "Norwalk",
+    "state": "Connecticut",
+    "zip": "06854"
+   },
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 516.0,
+   "acres": null,
+   "price": 200000.0,
+   "date": "2025-11-17",
+   "listingType": "sale",
+   "rentPeriod": null,
+   "geo": {
+    "lat": 41.098763,
+    "lng": -73.41755
+   },
+   "klass": "condo",
+   "tier": 4,
+   "why": "Within about a mile and a half, sold in the last 2 years",
+   "km": 0.04131044409398269,
+   "ppsf": 387.5968992248062
   }
  ]
 }

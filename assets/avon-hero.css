@@ -46,5 +46,40 @@ body.home-editorial .avon-portrait .magicsearch{padding-top:clamp(24px,3.2vw,48p
 }
 /* Fluid across the former phone breakpoint: no sudden vertical jump at 760px. */
 .home-editorial .avon-portrait{--avon-fade-end:clamp(580px,100vw,1450px)}
-.home-editorial .avon-portrait .avon-image-frame{padding-top:clamp(0px,calc(160px - 12vw),80px)}
+.home-editorial .avon-portrait .avon-image-frame{--avon-photo-top:clamp(0px,calc(160px - 12vw),80px);padding-top:var(--avon-photo-top)}
 .home-editorial .hero--avon>.wrap{padding-top:clamp(220px,18vw,260px);padding-bottom:clamp(12px,calc(6vw - 12px),64px)}
+
+/* Keep Avon in normal image sizing. The second photo always fades over an opaque layer. */
+.hero-trolley-layer {
+  position:absolute;inset:0;padding-top:var(--avon-photo-top);
+  background:#060608;opacity:0;transition:opacity 1.5s ease-in-out;
+}
+.avon-image-frame.is-trolley-visible .hero-trolley-layer { opacity:1; }
+.hero-trolley-layer img {
+  display:block;width:100%;height:min(56.2vw,80svh);
+  object-fit:cover;object-position:center 65%;
+  -webkit-mask-image:linear-gradient(#000 74%,transparent);
+  mask-image:linear-gradient(#000 74%,transparent);
+}
+.hero-photo-controls {
+  display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:12px;min-height:44px;
+  visibility:hidden;pointer-events:auto;
+}
+.hero-photo-controls.is-ready { visibility:visible; }
+.hero-photo-controls button {
+  min-height:44px;padding:0 12px;border:1px solid #ffffff46;border-radius:8px;
+  background:#08080bd9;color:#f5f2ec;font:600 12px/1.25 var(--sans);cursor:pointer;
+}
+.hero-photo-controls button:hover { background:#242126; }
+.hero-photo-controls button:focus-visible { outline:2px solid var(--gold-l);outline-offset:2px; }
+.gallery-trolley { margin:0;min-width:0;scroll-margin-top:105px; }
+.gallery-trolley img { display:block;width:100%;height:auto;border-radius:12px; }
+.gallery-trolley figcaption { margin-top:10px;color:var(--fg);font:500 15px/1.55 var(--sans); }
+.gallery-trolley figcaption span { display:block;color:var(--fg-soft);font-size:12px; }
+@media(max-width:760px) {
+  .hero-trolley-layer img { height:min(106vw,60svh);object-position:14% 58%; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .hero-trolley-layer { transition:none; }
+  .hero-photo-controls .hero-photo-play { display:none; }
+}

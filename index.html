@@ -606,7 +606,7 @@
 <link rel="stylesheet" href="assets/home-market.css?v=20261211clarity">
 <link rel="stylesheet" href="assets/home-tools.css?v=20261013b">
 <script src="assets/home-market.js?v=20261014c" defer></script>
-<link rel="stylesheet" href="assets/avon-hero.css?v=20261013c">
+<link rel="stylesheet" href="assets/avon-hero.css?v=20261211photos">
 <!-- Google Analytics: REMOVED 2026-08-11. The tag shipped with the placeholder ID
      G-XXXXXXXXXX, so every homepage view fetched googletagmanager and reported to an
      account that does not exist — a real request, a real render-blocking cost, zero data,
@@ -680,9 +680,31 @@
           "@id": "https://dtstamford.com/#avon-photo"
         },
         {
+          "@id": "https://dtstamford.com/#broad-street-trolley-photo"
+        },
+        {
           "@id": "https://dtstamford.com/#john-restrepo-headshot"
         }
       ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://dtstamford.com/#broad-street-trolley-photo",
+      "name": "Holiday trolley on Broad Street in downtown Stamford",
+      "contentUrl": "https://dtstamford.com/assets/stamford/stamford-ct-broad-street-holiday-trolley.jpg",
+      "encodingFormat": "image/jpeg",
+      "width": 1673,
+      "height": 940,
+      "caption": "A holiday trolley passes trees wrapped in lights on Broad Street in downtown Stamford, Connecticut.",
+      "description": "Night street photograph with AI-assisted glare reduction.",
+      "creditText": "Photo provided by John Restrepo",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Broad Street, Downtown Stamford, Connecticut"
+      },
+      "isPartOf": {
+        "@id": "https://dtstamford.com/#webpage"
+      }
     },
     {
       "@type": "ImageObject",
@@ -834,6 +856,10 @@
         <picture><source type="image/avif" srcset="assets/john-restrepo-stamford-ct-real-estate-agent-headshot-480w.avif 480w, assets/john-restrepo-stamford-ct-real-estate-agent-headshot-800w.avif 800w, assets/john-restrepo-stamford-ct-real-estate-agent-headshot.avif 1536w" sizes="88px"><source type="image/webp" srcset="assets/john-restrepo-stamford-ct-real-estate-agent-headshot-480w.webp 480w, assets/john-restrepo-stamford-ct-real-estate-agent-headshot-800w.webp 800w, assets/john-restrepo-stamford-ct-real-estate-agent-headshot.webp 1536w" sizes="88px"><img src="assets/john-restrepo-stamford-ct-real-estate-agent-headshot.jpg" srcset="assets/john-restrepo-stamford-ct-real-estate-agent-headshot-480w.jpg 480w, assets/john-restrepo-stamford-ct-real-estate-agent-headshot-800w.jpg 800w, assets/john-restrepo-stamford-ct-real-estate-agent-headshot.jpg 1536w" sizes="88px" alt="John Restrepo, licensed Connecticut real estate agent with Jarah Tuttle LLC in Stamford" width="1536" height="1024" decoding="async"></picture>
         <span class="hero-agent-copy"><span class="hero-agent-kicker">Meet your real estate agent</span><strong>John Restrepo</strong><span>Jarah Tuttle LLC</span><span class="hero-agent-arrow" aria-hidden="true">↗</span></span>
       </a>
+      <div class="hero-photo-controls" role="group" aria-label="Hero photos">
+        <button class="hero-photo-play" type="button">Pause photos</button>
+        <button class="hero-photo-next" type="button">Next photo</button>
+      </div>
     </div>
     <div class="scrollcue">Scroll</div>
   </section>
@@ -1231,6 +1257,13 @@
           <source type="image/avif" srcset="assets/stamford/downtown-stamford-ct-night.avif"><source type="image/webp" srcset="assets/stamford/downtown-stamford-ct-night.webp">
           <img class="img" src="assets/stamford/downtown-stamford-ct-night.jpg" alt="A cityscape with illuminated buildings and traffic lights in Downtown Stamford, CT" title="Downtown Stamford at Night" width="2400" height="1800" loading="lazy" decoding="async">
         </picture><span class="cap">Downtown Stamford · after dark</span></div>
+        <figure class="gallery-trolley g-12" id="broad-street-trolley-photo">
+          <picture>
+            <source type="image/webp" srcset="assets/stamford/stamford-ct-broad-street-holiday-trolley-800.webp 800w, assets/stamford/stamford-ct-broad-street-holiday-trolley.webp 1673w" sizes="(max-width: 760px) 100vw, 1180px">
+            <img src="assets/stamford/stamford-ct-broad-street-holiday-trolley.jpg" alt="A holiday trolley passes trees wrapped in lights on Broad Street in downtown Stamford, Connecticut" width="1673" height="940" loading="lazy" fetchpriority="low" decoding="async">
+          </picture>
+          <figcaption>Holiday lights on Broad Street, downtown Stamford. <span>Photo provided by John Restrepo, with AI-assisted glare reduction.</span></figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -1586,6 +1619,7 @@
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fcdcc63885554c618f3fea8816534803"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/home-navigation.js" defer></script>
 <script src="assets/home-motion.js?v=20261110" defer></script>
+<script src="assets/hero-photos.js?v=20261211" defer></script>
 <script src="/assets/home-inventory-trends.js?v=20261211clarity"></script>
 <script src="/assets/home-mobile-copy.js?v=20261110studio"></script>
 </body>

@@ -3,7 +3,7 @@
 .avon-portrait{grid-area:1/1;margin:0;min-width:0;width:100%}
 .avon-image-frame{display:block;position:relative;min-height:max(720px,96svh);background:#060608;outline-offset:-6px}
 .avon-image-frame picture{display:block}
-.avon-photo{display:block;width:100%;height:auto;aspect-ratio:4300/5492;object-fit:contain;position:static;transform:none;filter:none}
+.avon-photo{display:block;width:100%;height:auto;object-fit:contain;position:static;transform:none;filter:none}
 .avon-image-frame::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(6,6,8,.46),rgba(6,6,8,.08) 85%),linear-gradient(180deg,rgba(6,6,8,.16),transparent 65%,rgba(6,6,8,.25))}
 .home-editorial .hero--avon>.wrap{grid-area:1/1;position:relative;z-index:2;width:100%;padding-top:clamp(150px,14vw,220px);padding-bottom:80px;align-self:start;pointer-events:none}
 .home-editorial .hero--avon>.wrap a{pointer-events:auto}

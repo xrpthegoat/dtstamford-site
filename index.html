@@ -603,7 +603,7 @@
 </style>
 <link rel="alternate" type="application/rss+xml" title="The Stamford Journal" href="/feed.xml">
 <link rel="stylesheet" href="assets/home-editorial.css?v=20261203nav">
-<link rel="stylesheet" href="assets/home-market.css?v=20261013a">
+<link rel="stylesheet" href="assets/home-market.css?v=20261211clarity">
 <link rel="stylesheet" href="assets/home-tools.css?v=20261013b">
 <script src="assets/home-market.js?v=20261014c" defer></script>
 <link rel="stylesheet" href="assets/avon-hero.css?v=20261013c">
@@ -838,54 +838,17 @@
     <div class="scrollcue">Scroll</div>
   </section>
 
-  <!-- The plain-English front door to the whole search, sitting right below the live inventory +
-       new-today carousel. A plain GET form → search.html?ai=<question>, which opens the map search
-       with the question already running (assets/homes/ai-search.js parses it and sets real filters).
-       No JS needed here — it works for crawlers and before any script loads, and the example chips
-       are real, indexable links (good for GEO: they expose sample queries as crawlable URLs). -->
-  <style>
-    .magicsearch{padding:38px 0 34px;border-bottom:1px solid rgba(255,255,255,.08)}
-    .ms-wrap{max-width:840px;margin:0 auto;padding:0 20px;text-align:center}
-    .ms-eyebrow{display:inline-flex;align-items:center;gap:7px;font-family:"Space Mono",ui-monospace,monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:#e3c47e}
-    .ms-eyebrow .s{font-size:.9rem}
-    .magicsearch h2{font-family:"Bricolage Grotesque","Space Grotesk",system-ui,sans-serif;font-weight:700;font-size:clamp(1.55rem,3.6vw,2.35rem);line-height:1.08;letter-spacing:-.02em;color:#f3f3f5;margin:12px 0 7px}
-    .magicsearch h2 .g{color:#e3c47e}
-    /* Sized up 2026-08-07 (John: "looks small — wider or even taller"). This is the primary entry
-       point to the whole product, so it now reads as the hero control: wider (860 vs 690), a taller
-       touch target (~64px vs ~50), a 2px accent border, and a soft accent glow so it separates from
-       the near-black section instead of sinking into it. */
-    .ms-bar{display:flex;align-items:center;gap:12px;max-width:860px;margin:0 auto;padding:10px 10px 10px 24px;
-      border:2px solid rgba(227,196,126,.5);border-radius:999px;background:rgba(255,255,255,.05);
-      box-shadow:0 24px 60px -30px rgba(0,0,0,.95), 0 0 44px -22px rgba(227,196,126,.45);
-      transition:border-color .25s,background .25s,box-shadow .25s,transform .25s}
-    .ms-bar:hover{border-color:rgba(227,196,126,.7);transform:translateY(-1px)}
-    .ms-bar:focus-within{border-color:rgba(227,196,126,.9);background:rgba(227,196,126,.07);box-shadow:0 0 0 5px rgba(227,196,126,.13),0 24px 60px -30px rgba(0,0,0,.95)}
-    .ms-bar .s{color:#e3c47e;font-size:1.35rem;line-height:1;flex:none}
-    .ms-bar input{flex:1;min-width:0;border:0;outline:none;background:none;color:#f3f3f5;font-family:inherit;font-size:1.1rem;padding:19px 0}
-    .ms-bar input::placeholder{color:#8b8b93}
-    .ms-bar button{flex:none;border:0;cursor:pointer;border-radius:999px;padding:17px 38px;font-family:inherit;font-weight:700;font-size:1rem;color:#161006;background:linear-gradient(180deg,#eed6a3,#cbab68);box-shadow:0 10px 26px -14px rgba(227,196,126,.75);transition:transform .2s,box-shadow .2s}
-    .ms-bar button:hover{transform:translateY(-1px);box-shadow:0 14px 30px -14px rgba(227,196,126,.9)}
-    /* Phone: keep it generous but stack the button full-width so the input never shrinks to a sliver
-       (a 38px-padded button beside a text field on a 375px screen leaves ~120px to type in). */
-    @media(max-width:600px){
-      .magicsearch{padding:30px 0 28px}
-      .ms-bar{flex-wrap:wrap;padding:12px 14px;border-radius:26px;gap:10px}
-      .ms-bar .s{font-size:1.2rem}
-      .ms-bar input{font-size:1rem;padding:8px 0;flex:1 1 auto}
-      .ms-bar button{flex:1 1 100%;padding:15px 18px;font-size:.98rem}
-    }
-  </style>
-  <section class="magicsearch" id="home-search" aria-label="Search Stamford homes in plain English">
+  <!-- The GET form opens the map search with the plain-English request already entered. -->
+  <section class="magicsearch" id="home-search" aria-labelledby="home-search-title">
     <div class="ms-wrap">
-      
-      <h2>Describe your home. <span class="g">We'll find it.</span></h2>
-      <form class="ms-bar" action="search.html" method="get" role="search">
-        <span class="s" aria-hidden="true">✦</span>
-        <input type="text" name="ai" autocomplete="off" aria-label="Describe the home you want, in plain English"
-               placeholder="2-bed under $3,500 that takes dogs, walk to the train">
-        <button type="submit">Search <span class="ms-arrow" aria-hidden="true">↗</span></button>
+      <h2 id="home-search-title">Find your next home</h2>
+      <form class="ms-form" action="search.html" method="get" role="search" aria-label="Search Stamford homes">
+        <svg class="ms-icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+        <input type="search" name="ai" autocomplete="off" enterkeyhint="search" aria-label="Describe the home you want in plain English"
+               aria-describedby="home-search-example" placeholder="Location, budget, beds…">
+        <button type="submit">Search</button>
       </form>
-      <a class="seller-forms-link" href="#seller-forms">Seller forms</a>
+      <p class="ms-example" id="home-search-example">Try “2-bed rental under $3,500 near the train”</p>
     </div>
   </section>
 
@@ -959,39 +922,50 @@
       .li-chip b{font-size:1.02rem;line-height:1}
     }
   </style>
-  <section class="liveinv home-market" id="liveInv" aria-label="Stamford homes for sale and rent right now">
+  <section class="liveinv home-market" id="liveInv" aria-labelledby="market-title">
     <div class="wrap">
       <div class="market-heading">
-        <div><p class="market-kicker">Stamford &amp; nearby</p><h2>Your market, at a glance.</h2></div>
-        <a class="market-total" href="search.html"><span id="liTotal">1,548</span><span class="market-total-label">in Stamford &amp; nearby <span aria-hidden="true">↗</span></span></a>
+        <div>
+          <h2 id="market-title">Your market, at a glance.</h2>
+          <p class="market-scope">Available listings in Stamford and nearby towns, from SmartMLS.</p>
+        </div>
+        <a class="market-total" href="search.html"><span id="liTotal">1,548</span><span class="market-total-label">total listings <span aria-hidden="true">↗</span></span></a>
       </div>
       <div class="market-grid" id="liBands">
-        <article class="market-panel" aria-label="Homes for sale">
+        <article class="market-panel" aria-labelledby="market-sale-title">
+          <h3 id="market-sale-title" class="market-category">Homes for sale</h3>
           <div class="market-panel-top">
-            <a class="li-stat" href="search.html?type=sale"><span class="li-n" id="liSale">947</span><span class="li-l">homes for sale</span></a>
-            <span class="li-med" id="lbMedSale">Stamford median asking $715K</span>
+            <a class="li-stat" href="search.html?type=sale" aria-labelledby="market-sale-title liSale market-sale-count"><span class="li-n" id="liSale">947</span><span class="li-l" id="market-sale-count">available listings</span></a>
+            <span class="li-med" id="lbMedSale">Stamford median asking price $715K</span>
           </div>
-          <div class="market-bands" aria-label="Homes for sale by price">
-            <a class="li-chip" href="search.html?pmax=300000"><b id="lbSale300">79</b> <span>under $300K</span></a>
-            <a class="li-chip" href="search.html?pmax=600000"><b id="lbSale600">257</b> <span>under $600K</span></a>
-            <a class="li-chip" href="search.html?pmax=1000000"><b id="lbSale1m">494</b> <span>under $1M</span></a>
+          <div class="market-budget-group" role="group" aria-labelledby="market-sale-budget">
+            <p id="market-sale-budget">Browse by purchase price</p>
+            <div class="market-bands">
+              <a class="market-budget" href="search.html?pmax=300000"><span>Up to $300K</span><small><b id="lbSale300">79</b> listings</small></a>
+              <a class="market-budget" href="search.html?pmax=600000"><span>Up to $600K</span><small><b id="lbSale600">257</b> listings</small></a>
+              <a class="market-budget" href="search.html?pmax=1000000"><span>Up to $1M</span><small><b id="lbSale1m">494</b> listings</small></a>
+            </div>
           </div>
         </article>
-        <article class="market-panel" aria-label="Homes for rent">
+        <article class="market-panel" aria-labelledby="market-rent-title">
+          <h3 id="market-rent-title" class="market-category">Homes for rent</h3>
           <div class="market-panel-top">
-            <a class="li-stat" href="search.html?t=rent"><span class="li-n" id="liRent">601</span><span class="li-l">for rent</span></a>
-            <span class="li-med" id="lbMedRent">Stamford median $3,000/mo</span>
+            <a class="li-stat" href="search.html?t=rent" aria-labelledby="market-rent-title liRent market-rent-count"><span class="li-n" id="liRent">601</span><span class="li-l" id="market-rent-count">available listings</span></a>
+            <span class="li-med" id="lbMedRent">Stamford median monthly rent $3,000/mo</span>
           </div>
-          <div class="market-bands" aria-label="Homes for rent by price">
-            <a class="li-chip" href="search.html?t=rent&amp;pmax=1800"><b id="lbRent18">25</b> <span>under $1,800</span></a>
-            <a class="li-chip" href="search.html?t=rent&amp;pmax=2200"><b id="lbRent22">84</b> <span>under $2,200</span></a>
-            <a class="li-chip" href="search.html?t=rent&amp;pmax=3000"><b id="lbRent30">230</b> <span>under $3,000</span></a>
+          <div class="market-budget-group" role="group" aria-labelledby="market-rent-budget">
+            <p id="market-rent-budget">Browse by monthly rent</p>
+            <div class="market-bands">
+              <a class="market-budget" href="search.html?t=rent&amp;pmax=1800"><span>Up to $1,800</span><small><b id="lbRent18">25</b> listings</small></a>
+              <a class="market-budget" href="search.html?t=rent&amp;pmax=2200"><span>Up to $2,200</span><small><b id="lbRent22">84</b> listings</small></a>
+              <a class="market-budget" href="search.html?t=rent&amp;pmax=3000"><span>Up to $3,000</span><small><b id="lbRent30">230</b> listings</small></a>
+            </div>
           </div>
         </article>
       </div>
       <div class="li-new" id="liNew" hidden>
         <div class="market-new-heading">
-          <div class="li-new-hd"><span class="li-dot" aria-hidden="true"></span> Added today <span class="li-new-n" id="liNewN"></span></div>
+          <h3 class="li-new-hd">Listings added today <span class="li-new-n" id="liNewN"></span></h3>
           <button class="market-motion-toggle" type="button" aria-label="Pause new listings" aria-pressed="false" aria-controls="liNewRow" hidden><span class="market-motion-icon" aria-hidden="true">Ⅱ</span><span class="market-motion-label">Pause</span></button>
         </div>
         <div class="li-new-row" id="liNewRow" aria-label="New property listings"></div>
@@ -1037,9 +1011,9 @@
          feed-wide figure, so the served HTML was right and the rendered page was wrong. Prefer the
          Stamford field, keep the feed-wide one only as a last-resort fallback, and label honestly. */
       var _mS=s.medianSaleStamford||s.medianSale, _mSisStam=!!s.medianSaleStamford;
-      if(_mS){ var ms=document.getElementById('lbMedSale'); if(ms) ms.textContent=(_mSisStam?'Stamford median asking ':'median asking ')+shortM(_mS); }
+      if(_mS){ var ms=document.getElementById('lbMedSale'); if(ms) ms.textContent=(_mSisStam?'Stamford':'Area')+' median asking price '+shortM(_mS); }
       var _mR=s.medianRentStamford||s.medianRent, _mRisStam=!!s.medianRentStamford;
-      if(_mR){ var mr=document.getElementById('lbMedRent'); if(mr) mr.textContent=(_mRisStam?'Stamford median $':'median $')+Math.round(_mR).toLocaleString('en-US')+'/mo'; }
+      if(_mR){ var mr=document.getElementById('lbMedRent'); if(mr) mr.textContent=(_mRisStam?'Stamford':'Area')+' median monthly rent $'+Math.round(_mR).toLocaleString('en-US')+'/mo'; }
       formatMedian('lbMedSale'); formatMedian('lbMedRent');
       if(s.saleBands||s.rentBands){ var lb=document.getElementById('liBands'); if(lb) lb.hidden=false; }
       var nt=s.newToday||[];
@@ -1612,7 +1586,7 @@
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fcdcc63885554c618f3fea8816534803"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="assets/home-navigation.js" defer></script>
 <script src="assets/home-motion.js?v=20261110" defer></script>
-<script src="/assets/home-inventory-trends.js?v=20261110studio"></script>
+<script src="/assets/home-inventory-trends.js?v=20261211clarity"></script>
 <script src="/assets/home-mobile-copy.js?v=20261110studio"></script>
 </body>
 </html>

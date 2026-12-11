@@ -16,8 +16,8 @@
   [['forSale','for_sale'],['forRent','for_rent']].forEach(([now,old],i)=>{
    const current=Number(s[now]),previous=Number(before[old]);if(!Number.isFinite(current)||!Number.isFinite(previous)||previous<=0)throw Error('invalid history');
    const pct=(current-previous)/previous*100;const v=document.createElement('span');v.className='trend-value '+(pct<0?'down':pct===0?'flat':'up');
-   v.textContent=(pct>0?'↑ +':pct<0?'↓ −':'→ ')+Math.abs(pct).toFixed(1)+'%';
-   const t=document.createElement('span');t.textContent=(pct>0?'more':pct<0?'fewer':'same number of')+' listings vs last month';
+   v.textContent=Math.abs(pct).toFixed(1)+'%';
+   const t=document.createElement('span');t.textContent=pct===0?'change from a month ago':(pct>0?'more listings':'fewer listings')+' than a month ago';
    nodes[i].replaceChildren(v,t);nodes[i].title=current.toLocaleString()+' now; '+previous.toLocaleString()+' on '+target;
   });
   const fmt=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric'});

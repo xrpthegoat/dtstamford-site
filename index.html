@@ -606,7 +606,15 @@
 <link rel="stylesheet" href="assets/home-market.css?v=20261211searchspace">
 <link rel="stylesheet" href="assets/home-tools.css?v=20261013b">
 <script src="assets/home-market.js?v=20261014c" defer></script>
-<link rel="stylesheet" href="assets/avon-hero.css?v=20261211avonsearch">
+<link rel="stylesheet" href="assets/avon-hero.css?v=20261211winter">
+<script>
+  (() => {
+    const month = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York', month: 'numeric'
+    }).format(new Date());
+    if (['12', '1', '2'].includes(month)) document.documentElement.setAttribute('data-home-winter', '');
+  })();
+</script>
 <!-- Google Analytics: REMOVED 2026-08-11. The tag shipped with the placeholder ID
      G-XXXXXXXXXX, so every homepage view fetched googletagmanager and reported to an
      account that does not exist — a real request, a real render-blocking cost, zero data,

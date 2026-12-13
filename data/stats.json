@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T21:38:17Z",
+ "generatedAt": "2026-12-13T00:33:35Z",
  "date": "2026-12-12",
  "total": 1534,
- "soldComps": 11572,
+ "soldComps": 11570,
  "forSale": 932,
  "forRent": 602,
- "active": 1100,
+ "active": 1101,
  "comingSoon": 3,
- "newTodayCount": 3,
+ "newTodayCount": 5,
  "newToday": [
   {
    "mls": "24226100",
@@ -20,6 +20,20 @@
    "rentPeriod": "month",
    "leasePriceDesc": "Per Month",
    "beds": 2,
+   "baths": 1.0,
+   "withheld": false
+  },
+  {
+   "mls": "24226137",
+   "slug": "140-grove-street-stamford-connecticut-24226137",
+   "url": "homes/140-grove-street-stamford-connecticut-24226137.html",
+   "address": "140 Grove Street",
+   "city": "Stamford",
+   "price": 2000.0,
+   "listingType": "rent",
+   "rentPeriod": "month",
+   "leasePriceDesc": "Per Month",
+   "beds": 1,
    "baths": 1.0,
    "withheld": false
   },
@@ -50,6 +64,20 @@
    "beds": 2,
    "baths": 3.0,
    "withheld": false
+  },
+  {
+   "mls": "24226151",
+   "slug": "97-richards-avenue-norwalk-connecticut-24226151",
+   "url": "homes/97-richards-avenue-norwalk-connecticut-24226151.html",
+   "address": "97 Richards Avenue",
+   "city": "Norwalk",
+   "price": 3200.0,
+   "listingType": "rent",
+   "rentPeriod": "month",
+   "leasePriceDesc": "Per Month",
+   "beds": 2,
+   "baths": 2.0,
+   "withheld": false
   }
  ],
  "refreshHours": 3,
@@ -61,22 +89,22 @@
  "rentStatisticsBasis": "Confirmed per-month asking prices only; other and unknown periods excluded",
  "rentBands": {
   "u1800": 25,
-  "u2200": 86,
-  "u3000": 232
+  "u2200": 87,
+  "u3000": 233
  },
  "medianSale": 995000,
  "medianRent": 3500,
  "medianSaleStamford": 700000,
- "medianRentStamford": 3000,
+ "medianRentStamford": 3000.0,
  "stamfordSaleCount": 336,
- "medianSoldStamford": 730000.0,
- "stamfordSoldCount": 1151,
- "stamfordRentCount": 224,
+ "medianSoldStamford": 730000,
+ "stamfordSoldCount": 1148,
+ "stamfordRentCount": 225,
  "medianDomStamford": 22,
  "towns": {
-  "Stamford": 562,
+  "Stamford": 563,
   "Greenwich": 157,
-  "Norwalk": 407,
+  "Norwalk": 406,
   "Darien": 71,
   "New Canaan": 102,
   "Westport": 164,

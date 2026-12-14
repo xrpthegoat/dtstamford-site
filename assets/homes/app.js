@@ -568,7 +568,7 @@ function savedActionsHTML(list) {
   return `<div class="sa-head">💛 <b>${n}</b> saved ${n === 1 ? 'home' : 'homes'} — ready when you are.</div>
     ${acct}
     <div class="sa-btns">
-      <a class="sa-btn sa-gold" href="${savedSmsHref(list)}">📅 Schedule tours · ask John</a>
+      <a class="sa-btn sa-gold"${list.some((listing) => !isSold(listing)) ? ' data-conversion="showing"' : ''} href="${savedSmsHref(list)}">📅 Schedule tours · ask John</a>
       <button class="sa-btn" type="button" data-share-saved>↗ Share</button>
       <a class="sa-btn" href="homes-for-sale-stamford.html#alerts">🔔 Alert me to new ones like these</a>
     </div>`;
@@ -1380,8 +1380,8 @@ function renderDrawer(l) {
           <span class="d-callcta-s">Schedule a tour or ask about this property</span>
           <span class="d-callcta-arrow" aria-hidden="true">→</span></a>
         ${canText
-          ? `<a class="btn btn-act d-cta-text" href="${smsHref}">${ctaTextLabel}</a>`
-          : `<a class="btn btn-act" href="mailto:${EMAIL}?subject=${encodeURIComponent(ctaSubject)}&body=${mailBody}">${ctaLabel}</a>`}
+          ? `<a class="btn btn-act d-cta-text"${sold ? '' : ' data-conversion="showing"'} href="${smsHref}">${ctaTextLabel}</a>`
+          : `<a class="btn btn-act"${sold ? '' : ' data-conversion="showing"'} href="mailto:${EMAIL}?subject=${encodeURIComponent(ctaSubject)}&body=${mailBody}">${ctaLabel}</a>`}
         <button class="btn btn-out" data-fav="${esc(l.mls)}">${fav ? '♥ Saved' : '♡ Save'}</button>
         <button class="btn btn-out d-cta-share" id="dShare" aria-label="Share this listing" title="Share this listing"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13M8 7l4-4 4 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/></svg></button>
       </div>

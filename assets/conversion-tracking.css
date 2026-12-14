@@ -1,0 +1,35 @@
+.dts-analytics-choice {
+  position: fixed;
+  z-index: 10500;
+  inset: auto max(16px, env(safe-area-inset-right)) max(18px, env(safe-area-inset-bottom)) auto;
+  box-sizing: border-box;
+  width: min(360px, calc(100vw - 32px));
+  padding: 16px;
+  border: 1px solid #5a5240;
+  border-radius: 14px;
+  background: #1c1a17;
+  color: #f4efe4;
+  box-shadow: 0 8px 26px #0007;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+.dts-analytics-choice p { margin: 0 0 8px; }
+.dts-analytics-choice a { color: #edcf90; text-decoration: underline; }
+.dts-analytics-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+.dts-analytics-actions button, .dts-analytics-preferences {
+  min-height: 44px;
+  padding: 7px 12px;
+  border: 1px solid #b19b6d;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.dts-analytics-actions button:focus-visible, .dts-analytics-preferences:focus-visible {
+  outline: 2px solid #ffda88;
+  outline-offset: 2px;
+}
+.dts-analytics-actions [data-analytics-option="allow"] {
+  background: #f2d89f;
+  color: #1c1a17;
+}

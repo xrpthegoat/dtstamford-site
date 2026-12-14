@@ -14,6 +14,8 @@ only genuinely-missing LOCAL targets fail. External URLs, mailto/tel/sms/data/js
 Run locally the same way CI does, from the site root:  python3 .github/scripts/verify-site.py
 """
 import os, re, sys, collections
+from urllib.parse import urlsplit
+from xml.etree import ElementTree as ET
 
 ROOT = os.getcwd()
 CRITICAL = ["index.html", "404.html", "sitemap.xml", "contact.html", "blog.html", "robots.txt"]
@@ -58,6 +60,55 @@ def resolve(u, page):
         return [base + '.html', base + '/index.html', base]
     return [base]
 
+def sitemap_errors():
+    """Validate published page URLs across the sitemap index and its children."""
+    namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+    pending = ["sitemap.xml"]
+    visited = set()
+    pages = collections.Counter()
+    errors = []
+    while pending:
+        sitemap = pending.pop()
+        if sitemap in visited:
+            errors.append(f"{sitemap}: sitemap is referenced more than once")
+            continue
+        visited.add(sitemap)
+        try:
+            root = ET.parse(os.path.join(ROOT, sitemap)).getroot()
+        except (OSError, ET.ParseError) as error:
+            errors.append(f"{sitemap}: {error}")
+            continue
+
+        if root.tag == namespace + "sitemapindex":
+            entry_name = "sitemap"
+        elif root.tag == namespace + "urlset":
+            entry_name = "url"
+        else:
+            errors.append(f"{sitemap}: expected sitemapindex or urlset")
+            continue
+
+        entries = root.findall(namespace + entry_name)
+        if not entries:
+            errors.append(f"{sitemap}: no {entry_name} entries")
+        for entry in entries:
+            loc = (entry.findtext(namespace + "loc") or "").strip()
+            url = urlsplit(loc)
+            if url.scheme != "https" or url.netloc != "dtstamford.com" or url.query or url.fragment:
+                errors.append(f"{sitemap}: invalid public URL {loc!r}")
+                continue
+            if entry_name == "sitemap":
+                pending.append(url.path.lstrip("/"))
+            else:
+                pages[loc] += 1
+                if not any(candidate in DISK for candidate in resolve(loc, sitemap)):
+                    errors.append(f"{sitemap}: no page for {loc}")
+
+    rentals_url = "https://dtstamford.com/rentals/"
+    if pages[rentals_url] != 1:
+        errors.append(f"expected one sitemap entry for {rentals_url}; found {pages[rentals_url]}")
+    return errors, len(pages)
+
+
 def main():
     broken = collections.defaultdict(list)   # target -> [pages linking it]
     checked = 0
@@ -73,20 +124,14 @@ def main():
             if not any(c in DISK for c in cands):
                 broken[cands[0]].append(page)
 
-    # sitemap targets
-    sm_missing = []
-    if 'sitemap.xml' in DISK:
-        for loc in re.findall(r'<loc>\s*([^<]+?)\s*</loc>', open(os.path.join(ROOT, 'sitemap.xml')).read()):
-            cands = resolve(loc, 'sitemap.xml')
-            if cands and not any(c in DISK for c in cands):
-                sm_missing.append(loc)
+    sitemap_problems, sitemap_pages = sitemap_errors()
 
     crit_missing = [c for c in CRITICAL if c not in DISK]
 
-    problems = bool(broken or sm_missing or crit_missing)
+    problems = bool(broken or sitemap_problems or crit_missing)
     if not problems:
         print(f"✓ site integrity OK — {len(HTMLS)} pages, {checked} internal links/assets all resolve, "
-              f"{'sitemap clean' if 'sitemap.xml' in DISK else 'no sitemap'}, all critical pages present.")
+              f"{sitemap_pages} sitemap page URLs resolve, all critical pages present.")
         return 0
 
     print("✗ SITE INTEGRITY FAILED — deploy blocked (live site left untouched):\n")
@@ -98,9 +143,9 @@ def main():
         print(f"  Broken internal links/assets ({len(broken)} targets):")
         for tgt, pages in sorted(broken.items(), key=lambda x: -len(x[1]))[:50]:
             print(f"    - {tgt}  ({len(pages)}x, e.g. {pages[0]})")
-    if sm_missing:
-        print(f"  Sitemap URLs with no file ({len(sm_missing)}):")
-        for m in sm_missing[:50]:
+    if sitemap_problems:
+        print(f"  Sitemap problems ({len(sitemap_problems)}):")
+        for m in sitemap_problems[:50]:
             print(f"    - {m}")
     print("\nFix the missing file(s) or the link(s), then push again.")
     return 1

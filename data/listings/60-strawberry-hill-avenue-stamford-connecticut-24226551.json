@@ -1,6 +1,6 @@
 {
  "mls": "24226551",
- "slug": "stamford-connecticut-24226551",
+ "slug": "60-strawberry-hill-avenue-stamford-connecticut-24226551",
  "status": "Active",
  "listingType": "rent",
  "propertyType": "Residential Rental",
@@ -16,14 +16,14 @@
  "yearBuilt": 1972.0,
  "acres": null,
  "address": {
-  "line": null,
-  "unit": null,
-  "lineWithUnit": null,
+  "line": "60 Strawberry Hill Avenue",
+  "unit": "Unit 1206",
+  "lineWithUnit": "60 Strawberry Hill Avenue Unit 1206",
   "city": "Stamford",
   "state": "Connecticut",
   "zip": "06902"
  },
- "addressWithheld": true,
+ "addressWithheld": false,
  "attribution": {
   "office": "BHGRE Shore & Country",
   "officeId": "3623",
@@ -44,6 +44,10 @@
  ],
  "primaryPhotoOnly": false,
  "updated": "2026-12-15T19:40:02",
+ "geo": {
+  "lat": 41.062359,
+  "lng": -73.533613
+ },
  "facts": {
   "dom": 6,
   "listed": "2026-12-15",
@@ -71,8 +75,7 @@
   "waterfront": "Beach Rights",
   "directWaterfront": "0"
  },
- "indexable": false,
- "geo": null,
+ "indexable": true,
  "meta": {
   "disclaimer": "Listing data is provided courtesy of SmartMLS. Information is deemed reliable but not guaranteed accurate by the MLS. IDX information is provided exclusively for consumers' personal, non-commercial use and may not be used for any purpose other than to identify prospective properties consumers may be interested in purchasing.",
   "attribution": "Listing data provided courtesy of SmartMLS."
@@ -83,153 +86,188 @@
    "middle": null,
    "high": null,
    "lookup": "https://www.stamfordpublicschools.org/"
+  },
+  "grocery": [
+   {
+    "n": "Target",
+    "mi": 0.66,
+    "lat": 41.055148,
+    "lng": -73.541856
+   },
+   {
+    "n": "Stop & Shop",
+    "mi": 0.71,
+    "lat": 41.067985,
+    "lng": -73.544961
+   }
+  ],
+  "pharmacy": {
+   "n": "CVS Pharmacy",
+   "mi": 1.16,
+   "lat": 41.073653,
+   "lng": -73.549971,
+   "chain": "CVS"
+  },
+  "train": {
+   "n": "Glenbrook",
+   "mi": 0.93,
+   "lat": 41.07105,
+   "lng": -73.519888,
+   "line": "Metro-North Railroad"
+  },
+  "bus": {
+   "n": "Bedford St @ Hoyt St",
+   "mi": 0.23,
+   "lat": 41.061545,
+   "lng": -73.537864,
+   "walk": 5
   }
  },
  "comps": [
   {
-   "mls": "24225730",
-   "slug": "245-seaton-road-stamford-connecticut-24225730",
+   "mls": "24190686",
+   "slug": "60-strawberry-hill-avenue-stamford-connecticut-24190686",
    "address": {
-    "line": "245 Seaton Road",
-    "unit": "Unit 2",
-    "lineWithUnit": "245 Seaton Road Unit 2",
+    "line": "60 Strawberry Hill Avenue",
+    "unit": "Unit 415",
+    "lineWithUnit": "60 Strawberry Hill Avenue Unit 415",
     "city": "Stamford",
     "state": "Connecticut",
     "zip": "06902"
    },
    "beds": 1.0,
    "baths": 1.0,
-   "sqft": 575.0,
+   "sqft": 403.0,
    "acres": null,
-   "price": 2000.0,
-   "date": "2026-12-21",
+   "price": 1850.0,
+   "date": "2026-08-16",
    "listingType": "rent",
    "rentPeriod": "month",
    "geo": {
-    "lat": 41.060015,
-    "lng": -73.514312
+    "lat": 41.062359,
+    "lng": -73.533613
    },
    "klass": "rental",
-   "tier": 5,
-   "why": "Same town, sold in the last 3 years",
-   "km": null,
-   "ppsf": 3.4782608695652173
+   "tier": 1,
+   "why": "Same building, sold in the last year",
+   "km": 0.0,
+   "ppsf": 4.590570719602978
   },
   {
-   "mls": "24217623",
-   "slug": "125-prospect-street-stamford-connecticut-24217623",
+   "mls": "24164348",
+   "slug": "60-strawberry-hill-avenue-stamford-connecticut-24164348",
    "address": {
-    "line": "125 Prospect Street",
-    "unit": "Unit 1B",
-    "lineWithUnit": "125 Prospect Street Unit 1B",
-    "city": "Stamford",
-    "state": "Connecticut",
-    "zip": "06901"
-   },
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 520.0,
-   "acres": null,
-   "price": 1700.0,
-   "date": "2026-12-11",
-   "listingType": "rent",
-   "rentPeriod": "month",
-   "geo": {
-    "lat": 41.059555,
-    "lng": -73.534386
-   },
-   "klass": "rental",
-   "tier": 5,
-   "why": "Same town, sold in the last 3 years",
-   "km": null,
-   "ppsf": 3.269230769230769
-  },
-  {
-   "mls": "24214176",
-   "slug": "400-main-street-stamford-connecticut-24214176",
-   "address": {
-    "line": "400 Main Street",
-    "unit": "Unit 201",
-    "lineWithUnit": "400 Main Street Unit 201",
-    "city": "Stamford",
-    "state": "Connecticut",
-    "zip": "06901"
-   },
-   "beds": 1.0,
-   "baths": 1.0,
-   "sqft": 504.0,
-   "acres": null,
-   "price": 2450.0,
-   "date": "2026-12-07",
-   "listingType": "rent",
-   "rentPeriod": "month",
-   "geo": {
-    "lat": 41.053356,
-    "lng": -73.539831
-   },
-   "klass": "rental",
-   "tier": 5,
-   "why": "Same town, sold in the last 3 years",
-   "km": null,
-   "ppsf": 4.861111111111111
-  },
-  {
-   "mls": "24216231",
-   "slug": "138-1-woodside-green-street-stamford-connecticut-24216231",
-   "address": {
-    "line": "138-1 woodside green Street",
-    "unit": "Unit 1",
-    "lineWithUnit": "138-1 woodside green Street Unit 1",
-    "city": "Stamford",
-    "state": "Connecticut",
-    "zip": "06901"
-   },
-   "beds": 0.0,
-   "baths": 1.0,
-   "sqft": 474.0,
-   "acres": null,
-   "price": 1650.0,
-   "date": "2026-11-20",
-   "listingType": "rent",
-   "rentPeriod": "month",
-   "geo": {
-    "lat": 41.066006,
-    "lng": -73.546798
-   },
-   "klass": "rental",
-   "tier": 5,
-   "why": "Same town, sold in the last 3 years",
-   "km": null,
-   "ppsf": 3.481012658227848
-  },
-  {
-   "mls": "24208492",
-   "slug": "257-long-ridge-road-stamford-connecticut-24208492",
-   "address": {
-    "line": "257 Long Ridge Road",
-    "unit": null,
-    "lineWithUnit": "257 Long Ridge Road",
+    "line": "60 Strawberry Hill Avenue",
+    "unit": "Unit 605",
+    "lineWithUnit": "60 Strawberry Hill Avenue Unit 605",
     "city": "Stamford",
     "state": "Connecticut",
     "zip": "06902"
    },
    "beds": 1.0,
    "baths": 1.0,
-   "sqft": 500.0,
-   "acres": 0.37,
-   "price": 2400.0,
-   "date": "2026-11-14",
+   "sqft": 403.0,
+   "acres": null,
+   "price": 1800.0,
+   "date": "2026-04-15",
    "listingType": "rent",
    "rentPeriod": "month",
    "geo": {
-    "lat": 41.079719,
-    "lng": -73.553172
+    "lat": 41.062359,
+    "lng": -73.533613
    },
    "klass": "rental",
-   "tier": 5,
-   "why": "Same town, sold in the last 3 years",
-   "km": null,
-   "ppsf": 4.8
+   "tier": 1,
+   "why": "Same building, sold in the last year",
+   "km": 0.0,
+   "ppsf": 4.4665012406947895
+  },
+  {
+   "mls": "24161401",
+   "slug": "60-strawberry-hill-avenue-stamford-connecticut-24161401",
+   "address": {
+    "line": "60 Strawberry Hill Avenue",
+    "unit": "Unit 1002",
+    "lineWithUnit": "60 Strawberry Hill Avenue Unit 1002",
+    "city": "Stamford",
+    "state": "Connecticut",
+    "zip": "06902"
+   },
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 431.0,
+   "acres": null,
+   "price": 1850.0,
+   "date": "2026-03-27",
+   "listingType": "rent",
+   "rentPeriod": "month",
+   "geo": {
+    "lat": 41.062366,
+    "lng": -73.53354
+   },
+   "klass": "rental",
+   "tier": 1,
+   "why": "Same building, sold in the last year",
+   "km": 0.006169647325913045,
+   "ppsf": 4.292343387470997
+  },
+  {
+   "mls": "24092380",
+   "slug": "60-strawberry-hill-avenue-stamford-connecticut-24092380",
+   "address": {
+    "line": "60 Strawberry Hill Avenue",
+    "unit": "Unit 1016",
+    "lineWithUnit": "60 Strawberry Hill Avenue Unit 1016",
+    "city": "Stamford",
+    "state": "Connecticut",
+    "zip": "06902"
+   },
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 427.0,
+   "acres": null,
+   "price": 1775.0,
+   "date": "2025-06-20",
+   "listingType": "rent",
+   "rentPeriod": "month",
+   "geo": {
+    "lat": 41.062359,
+    "lng": -73.533613
+   },
+   "klass": "rental",
+   "tier": 2,
+   "why": "Same building, sold in the last 2 years",
+   "km": 0.0,
+   "ppsf": 4.156908665105386
+  },
+  {
+   "mls": "24114016",
+   "slug": "60-strawberry-hill-avenue-stamford-connecticut-24114016",
+   "address": {
+    "line": "60 Strawberry Hill Avenue",
+    "unit": "Unit 1017",
+    "lineWithUnit": "60 Strawberry Hill Avenue Unit 1017",
+    "city": "Stamford",
+    "state": "Connecticut",
+    "zip": "06902"
+   },
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 431.0,
+   "acres": null,
+   "price": 1750.0,
+   "date": "2025-09-08",
+   "listingType": "rent",
+   "rentPeriod": "month",
+   "geo": {
+    "lat": 41.06236,
+    "lng": -73.533615
+   },
+   "klass": "rental",
+   "tier": 2,
+   "why": "Same building, sold in the last 2 years",
+   "km": 0.00020119935801706898,
+   "ppsf": 4.060324825986079
   }
  ]
 }

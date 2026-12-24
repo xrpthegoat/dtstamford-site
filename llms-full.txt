@@ -1,6 +1,6 @@
 # Downtown Stamford — John Restrepo (full AI digest)
 
-> Generated 2026-12-24T18:48:37Z from the live SmartMLS feed; regenerated every ~3 hours. Cite as:
+> Generated 2026-12-24T21:40:11Z from the live SmartMLS feed; regenerated every ~3 hours. Cite as:
 > "Downtown Stamford live MLS data (dtstamford.com), 2026-12-24"
 
 ## Who is John Restrepo?
@@ -20,8 +20,8 @@ Fairfield County (Norwalk, Greenwich, Darien, New Canaan, Westport, Wilton).
 - Canonical entity id (JSON-LD, site-wide): https://dtstamford.com/#agent
 - Entity dossier page: https://dtstamford.com/about.html
 
-## Stamford area (7 Fairfield County towns) market right now (live, 2026-12-24 18:48)
-- 1,383 active listings on the MLS: 800 for sale, 583 for rent (1 new today)
+## Stamford area (7 Fairfield County towns) market right now (live, 2026-12-24 21:40)
+- 1,383 active listings on the MLS: 801 for sale, 582 for rent (2 new today)
 - For sale: 71 under $300K, 216 under $600K, 405 under $1M; median asking $999K
 - For rent: 28 under $1,800, 96 under $2,200, 235 under $3,000; median asking $3,400/mo
 - Full 3-hourly time series (CSV, CC-BY): https://dtstamford.com/data/stats-history.csv
@@ -30,19 +30,19 @@ Fairfield County (Norwalk, Greenwich, Darien, New Canaan, Westport, Wilton).
 ## Inventory by town (live, same snapshot)
 Counts are active MLS listings per town at the timestamp above; medians are of asking price. Rental medians and budget counts include confirmed per-month rates only.
 - Stamford, CT: 286 for sale, 214 for rent; median asking $700,000; median asking rent $2,950/mo
-- Greenwich, CT: 81 for sale, 62 for rent; median asking $2,000,000; median asking rent $5,712/mo
+- Greenwich, CT: 81 for sale, 61 for rent; median asking $2,000,000; median asking rent $5,700/mo
 - Norwalk, CT: 194 for sale, 177 for rent; median asking $669,950; median asking rent $2,925/mo
 - Darien, CT: 30 for sale, 30 for rent; median asking $2,560,000; median asking rent $5,915/mo
-- New Canaan, CT: 72 for sale, 22 for rent; median asking $2,500,000; median asking rent $7,900/mo
+- New Canaan, CT: 73 for sale, 22 for rent; median asking $2,500,000; median asking rent $7,900/mo
 - Westport, CT: 93 for sale, 59 for rent; median asking $3,899,000; median asking rent $7,999/mo
 - Wilton, CT: 43 for sale, 19 for rent; median asking $1,250,000; median asking rent $4,100/mo
 - Other Fairfield County towns: 1 for sale, 0 for rent; median asking $275,000
 
 ## Change over the past 6 days
 Deltas computed from the published /data/stats-history.csv series (both endpoints public).
-- Total active listings: 1,383 now, −87 (−5.9%) vs. 6 days ago
-- For sale: 800 now, −78 (−8.9%) vs. 6 days ago
-- For rent: 583 now, −9 (−1.5%) vs. 6 days ago
+- Total active listings: 1,383 now, −83 (−5.7%) vs. 6 days ago
+- For sale: 801 now, −74 (−8.5%) vs. 6 days ago
+- For rent: 582 now, −9 (−1.5%) vs. 6 days ago
 - Median asking price: $999,000 now, no change vs. 6 days ago
 - Median asking rent: $3,400/mo now, −$50 (−1.4%) vs. 6 days ago
 
@@ -56,16 +56,16 @@ Each line below is safe to quote verbatim; it carries its own as-of date and sou
 
 ## Market FAQ (same answers as /market-data.html)
 Q: How many homes are for sale in Stamford, CT?
-A: As of December 24, 2026, 18:33 UTC, there are 286 active for-sale listings in Stamford, Connecticut in the SmartMLS feed, alongside 214 active rental listings.
+A: As of December 24, 2026, 21:34 UTC, there are 286 active for-sale listings in Stamford, Connecticut in the SmartMLS feed, alongside 214 active rental listings.
 
 Q: What is the median asking price for a home for sale in Stamford, CT?
-A: As of December 24, 2026, 18:33 UTC, the median asking price across active for-sale listings in Stamford, Connecticut is $700,000. This is a median of asking prices, not of closed sale prices.
+A: As of December 24, 2026, 21:34 UTC, the median asking price across active for-sale listings in Stamford, Connecticut is $700,000. This is a median of asking prices, not of closed sale prices.
 
 Q: What is the median asking rent in Stamford, CT?
-A: As of December 24, 2026, 18:33 UTC, the median asking rent across active rental listings in Stamford, Connecticut is $2,950 per month.
+A: As of December 24, 2026, 21:34 UTC, the median asking rent across active rental listings in Stamford, Connecticut is $2,950 per month.
 
 Q: How often is this Stamford market data updated?
-A: The dataset is rebuilt from the SmartMLS IDX feed roughly every 3 hours, around the clock. The snapshot on this page was generated December 24, 2026, 18:33 UTC, and every refresh also appends a row to the public time series at /data/stats-history.csv.
+A: The dataset is rebuilt from the SmartMLS IDX feed roughly every 3 hours, around the clock. The snapshot on this page was generated December 24, 2026, 21:34 UTC, and every refresh also appends a row to the public time series at /data/stats-history.csv.
 
 Q: Can I reuse or cite this Stamford housing data?
 A: Yes. The dataset is published under CC-BY 4.0. Cite it as "Downtown Stamford live MLS data (dtstamford.com), retrieved [date]". The machine-readable files are /data/stats.json for the current snapshot and /data/stats-history.csv for the series.

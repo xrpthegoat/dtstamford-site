@@ -1,14 +1,28 @@
 {
- "generatedAt": "2026-12-29T15:36:17Z",
+ "generatedAt": "2026-12-29T18:37:13Z",
  "date": "2026-12-29",
- "total": 1367,
- "soldComps": 11555,
- "forSale": 791,
- "forRent": 576,
+ "total": 1366,
+ "soldComps": 11559,
+ "forSale": 792,
+ "forRent": 574,
  "active": 984,
  "comingSoon": 6,
- "newTodayCount": 4,
+ "newTodayCount": 8,
  "newToday": [
+  {
+   "mls": "24227254",
+   "slug": "72-standish-road-stamford-connecticut-24227254",
+   "url": "homes/72-standish-road-stamford-connecticut-24227254.html",
+   "address": "72 Standish Road",
+   "city": "Stamford",
+   "price": 275000.0,
+   "listingType": "sale",
+   "rentPeriod": null,
+   "leasePriceDesc": null,
+   "beds": 2,
+   "baths": 1.0,
+   "withheld": false
+  },
   {
    "mls": "24227774",
    "slug": "64-colonial-road-stamford-connecticut-24227774",
@@ -36,41 +50,13 @@
    "beds": 1,
    "baths": 1.0,
    "withheld": false
-  },
-  {
-   "mls": "24227768",
-   "slug": "43-soundview-avenue-norwalk-connecticut-24227768",
-   "url": "homes/43-soundview-avenue-norwalk-connecticut-24227768.html",
-   "address": "43 Soundview Avenue",
-   "city": "Norwalk",
-   "price": 485000.0,
-   "listingType": "sale",
-   "rentPeriod": null,
-   "leasePriceDesc": null,
-   "beds": 2,
-   "baths": 2.0,
-   "withheld": false
-  },
-  {
-   "mls": "24226571",
-   "slug": "9-rowland-place-westport-connecticut-24226571",
-   "url": "homes/9-rowland-place-westport-connecticut-24226571.html",
-   "address": "9 Rowland Place",
-   "city": "Westport",
-   "price": 7500.0,
-   "listingType": "rent",
-   "rentPeriod": "month",
-   "leasePriceDesc": "Per Month",
-   "beds": 3,
-   "baths": 2.0,
-   "withheld": false
   }
  ],
  "refreshHours": 3,
  "saleBands": {
-  "u300k": 72,
-  "u600k": 215,
-  "u1m": 398
+  "u300k": 73,
+  "u600k": 217,
+  "u1m": 400
  },
  "rentStatisticsBasis": "Confirmed per-month asking prices only; other and unknown periods excluded",
  "rentBands": {
@@ -78,23 +64,23 @@
   "u2200": 95,
   "u3000": 239
  },
- "medianSale": 999999.0,
- "medianRent": 3308,
- "medianSaleStamford": 700000.0,
- "medianRentStamford": 2950.0,
- "stamfordSaleCount": 283,
+ "medianSale": 999450,
+ "medianRent": 3300,
+ "medianSaleStamford": 700000,
+ "medianRentStamford": 2950,
+ "stamfordSaleCount": 284,
  "medianSoldStamford": 732250,
  "stamfordSoldCount": 1152,
- "stamfordRentCount": 209,
+ "stamfordRentCount": 208,
  "medianDomStamford": 22,
  "towns": {
   "Stamford": 494,
   "Greenwich": 137,
-  "Norwalk": 369,
+  "Norwalk": 370,
   "Darien": 59,
   "New Canaan": 94,
-  "Westport": 153,
-  "Wilton": 60,
+  "Westport": 152,
+  "Wilton": 59,
   "Redding": 1
  }
 }

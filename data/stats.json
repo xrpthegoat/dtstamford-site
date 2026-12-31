@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-30T21:38:16Z",
+ "generatedAt": "2026-12-31T00:37:54Z",
  "date": "2026-12-30",
- "total": 1356,
+ "total": 1353,
  "soldComps": 11562,
- "forSale": 786,
- "forRent": 570,
+ "forSale": 781,
+ "forRent": 572,
  "active": 978,
  "comingSoon": 9,
- "newTodayCount": 3,
+ "newTodayCount": 5,
  "newToday": [
   {
    "mls": "24208781",
@@ -50,36 +50,64 @@
    "beds": 3,
    "baths": 4.0,
    "withheld": false
+  },
+  {
+   "mls": "24221610",
+   "slug": "greenwich-connecticut-24221610",
+   "url": "homes/greenwich-connecticut-24221610.html",
+   "address": "Greenwich, Connecticut",
+   "city": "Greenwich",
+   "price": 4950.0,
+   "listingType": "rent",
+   "rentPeriod": "month",
+   "leasePriceDesc": "Per Month",
+   "beds": 3,
+   "baths": 3.0,
+   "withheld": true
+  },
+  {
+   "mls": "24228158",
+   "slug": "30-woodbury-avenue-norwalk-connecticut-24228158",
+   "url": "homes/30-woodbury-avenue-norwalk-connecticut-24228158.html",
+   "address": "30 Woodbury Avenue",
+   "city": "Norwalk",
+   "price": 2950.0,
+   "listingType": "rent",
+   "rentPeriod": "month",
+   "leasePriceDesc": "Per Month",
+   "beds": 2,
+   "baths": 1.0,
+   "withheld": false
   }
  ],
  "refreshHours": 3,
  "saleBands": {
-  "u300k": 73,
-  "u600k": 215,
-  "u1m": 397
+  "u300k": 72,
+  "u600k": 214,
+  "u1m": 393
  },
  "rentStatisticsBasis": "Confirmed per-month asking prices only; other and unknown periods excluded",
  "rentBands": {
   "u1800": 26,
   "u2200": 91,
-  "u3000": 235
+  "u3000": 236
  },
- "medianSale": 999450,
+ "medianSale": 999999.0,
  "medianRent": 3308,
- "medianSaleStamford": 700000.0,
+ "medianSaleStamford": 700000,
  "medianRentStamford": 2950.0,
- "stamfordSaleCount": 281,
+ "stamfordSaleCount": 278,
  "medianSoldStamford": 732250,
- "stamfordSoldCount": 1148,
+ "stamfordSoldCount": 1138,
  "stamfordRentCount": 205,
  "medianDomStamford": 22,
  "towns": {
-  "Stamford": 488,
-  "Greenwich": 135,
+  "Stamford": 485,
+  "Greenwich": 136,
   "Norwalk": 370,
   "Darien": 59,
   "New Canaan": 94,
-  "Westport": 151,
+  "Westport": 150,
   "Wilton": 58,
   "Redding": 1
  }

@@ -168,8 +168,8 @@
     "lng": -73.52944
    },
    "klass": "rental",
-   "tier": 1,
-   "why": "Same building, sold in the last year",
+   "tier": 2,
+   "why": "Same building, sold in the last 2 years",
    "km": 0.0,
    "ppsf": 2.0833333333333335
   },
@@ -232,35 +232,6 @@
    "ppsf": 2.0
   },
   {
-   "mls": "24141578",
-   "slug": "170-forest-street-stamford-connecticut-24141578",
-   "address": {
-    "line": "170 Forest Street",
-    "unit": "Apt 15",
-    "lineWithUnit": "170 Forest Street Apt 15",
-    "city": "Stamford",
-    "state": "Connecticut",
-    "zip": "06901"
-   },
-   "beds": 2.0,
-   "baths": 3.0,
-   "sqft": 1400.0,
-   "acres": null,
-   "price": 3800.0,
-   "date": "2025-12-05",
-   "listingType": "rent",
-   "rentPeriod": "month",
-   "geo": {
-    "lat": 41.056696,
-    "lng": -73.531565
-   },
-   "klass": "rental",
-   "tier": 3,
-   "why": "Within a 15-minute walk, sold in the last year",
-   "km": 0.18022980080391673,
-   "ppsf": 2.7142857142857144
-  },
-  {
    "mls": "24210614",
    "slug": "42-highland-road-stamford-connecticut-24210614",
    "address": {
@@ -288,6 +259,35 @@
    "why": "Within a 15-minute walk, sold in the last year",
    "km": 0.2504944457229445,
    "ppsf": 1.9869215291750504
+  },
+  {
+   "mls": "24167883",
+   "slug": "45-highland-road-stamford-connecticut-24167883",
+   "address": {
+    "line": "45 Highland Road",
+    "unit": "Unit 45",
+    "lineWithUnit": "45 Highland Road Unit 45",
+    "city": "Stamford",
+    "state": "Connecticut",
+    "zip": "06902"
+   },
+   "beds": 3.0,
+   "baths": 3.0,
+   "sqft": 1800.0,
+   "acres": null,
+   "price": 4100.0,
+   "date": "2026-06-02",
+   "listingType": "rent",
+   "rentPeriod": "month",
+   "geo": {
+    "lat": 41.057343,
+    "lng": -73.53243
+   },
+   "klass": "rental",
+   "tier": 3,
+   "why": "Within a 15-minute walk, sold in the last year",
+   "km": 0.25467617675521004,
+   "ppsf": 2.2777777777777777
   }
  ]
 }
